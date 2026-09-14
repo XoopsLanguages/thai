@@ -1,0 +1,864 @@
+ความแตกต่างทางภาษา
+=====================
+
+ด้านล่างนี้คือความแตกต่างด้านภาษาจากเวอร์ชันหนึ่งไปยังเวอร์ชันถัดไป
+
+================================
+2026/09: Version 2.8.0-Alpha1
+================================
+
+/htdocs/modules/system/language/english/modinfo.php
+- เพิ่มแล้ว define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Enable Languages administration');
+- เพิ่มแล้ว define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Manage the locale registry, language packs, health checks, and site translation overrides.');
+- เพิ่มแล้ว define('_MI_SYSTEM_BNAME14', 'Language Switcher');
+
+/htdocs/modules/system/language/english/admin.php
+- เพิ่มแล้ว define('_AM_SYSTEM_LANGUAGES', 'Languages');
+- เพิ่มแล้ว define('_AM_SYSTEM_LANGUAGES_DESC', 'Manage installed UI locales, language-pack status, and site translation overrides.');
+
+================================
+2026/09: Version 2.7.4-Beta2
+================================
+/htdocs/modules/profile/language/english/admin.php
+- เพิ่มแล้ว define('_PROFILE_AM_DELETE_FAILED', 'Deleting %s failed; the account was not removed');
+
+/htdocs/modules/system/language/english/admin/preferences.php
+- เพิ่มแล้ว define('_MD_AM_TWOFACTORMODE', 'Two-factor authentication');
+- เพิ่มแล้ว define('_MD_AM_TWOFACTORMODEDSC', 'Off pauses every second-factor challenge while keeping each member\'s enrolment. Optional lets members enrol an authenticator app or e-mail codes, and challenges members who have enrolled.');
+- เพิ่มแล้ว define('_MD_AM_TWOFACTORMODE_OFF', 'Off (paused)');
+- เพิ่มแล้ว define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Optional');
+
+/htdocs/language/english/user2fa.php (ไฟล์ใหม่)
+- เพิ่มแล้ว define('_US_2FA_HTTP_LOGIN', 'This popup cannot complete a two-factor login over HTTP because your password would be sent without encryption. Use the site login instead, or ask the administrator to enable HTTPS for the site.');
+- เพิ่มแล้ว define('_US_2FA_TITLE', 'Second step');
+- เพิ่มแล้ว define('_US_2FA_PROMPT', 'Enter the code from your authenticator app');
+- เพิ่มแล้ว define('_US_2FA_CODE', 'Authenticator code');
+- เพิ่มแล้ว define('_US_2FA_PROMPT_EMAIL', 'We sent a six-digit code to %s. Enter it below.');
+- เพิ่มแล้ว define('_US_2FA_CODE_EMAIL', 'Code from your e-mail');
+- เพิ่มแล้ว define('_US_2FA_SEND', 'Send a new code');
+- เพิ่มแล้ว define('_US_2FA_SENT', 'A new code was sent to %s. It is valid for ten minutes.');
+- เพิ่มแล้ว define('_US_2FA_SEND_WAIT', 'A code was sent less than a minute ago. Check your inbox and spam folder before requesting another one.');
+- เพิ่มแล้ว define('_US_2FA_SEND_FAILED', 'The code could not be sent right now. Try again in a moment, or use a recovery code.');
+- เพิ่มแล้ว define('_US_2FA_EMAIL_SUBJECT', '%s: your sign-in code');
+- เพิ่มแล้ว define('_US_2FA_EMAIL_BODY', 'Your sign-in code for %s is:\n\n%s\n\nIt is valid for %d minutes and works once. If you did not request it, ignore this message and consider changing your password.');
+- เพิ่มแล้ว define('_US_2FA_RECOVERY', 'Use a recovery code instead');
+- เพิ่มแล้ว define('_US_2FA_RECOVERY_HINT', 'Each recovery code works once. Using one sends you an e-mail.');
+- เพิ่มแล้ว define('_US_2FA_SUBMIT', 'Continue');
+- เพิ่มแล้ว define('_US_2FA_STARTAGAIN', 'This sign-in has expired or was interrupted. Please start again.');
+- เพิ่มแล้ว define('_US_2FA_BACKTOLOGIN', 'Back to the login form');
+- เพิ่มแล้ว define('_US_2FA_BADCODE', 'That code was not accepted.');
+- เพิ่มแล้ว define('_US_2FA_LOCKED', 'Too many attempts. The second step is locked for fifteen minutes; a recovery code still works.');
+- เพิ่มแล้ว define('_US_2FA_UNAVAILABLE', 'The second step is not available right now. A recovery code still works, or contact the site administrator.');
+- เพิ่มแล้ว define('_US_2FA_REQUIRED', 'This account has two-factor authentication enabled. Please sign in through the site\'s login page.');
+- เพิ่มแล้ว define('_US_2FA_LOCKED_MAIL_SUBJECT', '%s: second step locked');
+- เพิ่มแล้ว define('_US_2FA_LOCKED_MAIL_BODY', 'Five wrong second-step codes were entered for your account at %s from %s. The second step is locked for fifteen minutes. If this was not you, change your password.');
+- เพิ่มแล้ว define('_US_2FA_RECOVERY_MAIL_SUBJECT', '%s: a recovery code was used');
+- เพิ่มแล้ว define('_US_2FA_RECOVERY_MAIL_BODY', 'A recovery code was used to sign in to your account at %s from %s. That code no longer works. If this was not you, change your password and reset your recovery codes.');
+
+/htdocs/language/english/user2famanage.php (ไฟล์ใหม่)
+- เพิ่มแล้ว define('_US_2FAM_TITLE', 'Two-factor authentication');
+- เพิ่มแล้ว define('_US_2FAM_PASSWORD', 'Your current password');
+- เพิ่มแล้ว define('_US_2FAM_ENABLE', 'Set up an authenticator');
+- เพิ่มแล้ว define('_US_2FAM_CONFIRM', 'Confirm authenticator');
+- เพิ่มแล้ว define('_US_2FAM_CHOOSE', 'Choose how you want to receive your second step: an authenticator app, or a code by e-mail.');
+- เพิ่มแล้ว define('_US_2FAM_ENABLE_EMAIL', 'Use e-mail codes');
+- เพิ่มแล้ว define('_US_2FAM_EMAIL_HELP', 'E-mail codes: a six-digit code is sent to %s each time you sign in. Less secure than an authenticator app, because anyone who can read your e-mail can pass this step.');
+- เพิ่มแล้ว define('_US_2FAM_EMAIL_STEP', 'We sent a six-digit code to %s. Enter it below to confirm. It is valid for ten minutes.');
+- เพิ่มแล้ว define('_US_2FAM_CONFIRM_EMAIL', 'Confirm e-mail codes');
+- เพิ่มแล้ว define('_US_2FAM_CODE_HELP_EMAIL', 'The six-digit code from the e-mail we just sent you.');
+- เพิ่มแล้ว define('_US_2FAM_ENABLED_EMAIL', 'E-mail codes are enrolled. To make a change, enter your current password and the code we e-mail you, or a recovery code. Use the button below to request a code.');
+- เพิ่มแล้ว define('_US_2FAM_SEND', 'Send me a code');
+- เพิ่มแล้ว define('_US_2FAM_MANUAL', 'Manual setup key');
+- เพิ่มแล้ว define('_US_2FAM_SCAN', 'QR code for your authenticator app');
+- เพิ่มแล้ว define('_US_2FAM_STEP_APP', 'You need an authenticator: any app or password manager that generates time-based one-time codes (TOTP) will work, on your phone or computer. If you do not have one yet, install one of your choice first (e.g. Google Authenticator, Microsoft Authenticator, Aegis or FreeOTP).');
+- เพิ่มแล้ว define('_US_2FAM_STEP_ADD', 'In the app, add an account: scan this QR code, or choose manual entry and type the setup key shown below it.');
+- เพิ่มแล้ว define('_US_2FAM_STEP_CODE', 'The app now shows a six-digit code that changes every 30 seconds. Type the code it shows right now into the field below and confirm.');
+- เพิ่มแล้ว define('_US_2FAM_CODE_HELP', 'The six-digit code your authenticator app shows right now.');
+- เพิ่มแล้ว define('_US_2FAM_HTTP', 'This connection uses plain HTTP. Your password, session, authenticator setup key and recovery codes can be intercepted. Use HTTPS whenever possible.');
+- เพิ่มแล้ว define('_US_2FAM_CODES', 'Save these recovery codes now');
+- เพิ่มแล้ว define('_US_2FAM_CODES_HELP', 'Each code works once. These codes will not be displayed again. Keep them somewhere safe, separate from this account.');
+- เพิ่มแล้ว define('_US_2FAM_DISABLE', 'Disable two-factor authentication');
+- เพิ่มแล้ว define('_US_2FAM_REGENERATE', 'Replace recovery codes');
+- เพิ่มแล้ว define('_US_2FAM_ENABLED', 'An authenticator is enrolled. Enter your current password and an authenticator or recovery code to make a change.');
+- เพิ่มแล้ว define('_US_2FAM_DISABLED', 'Two-factor authentication is disabled.');
+- เพิ่มแล้ว define('_US_2FAM_PAUSED', 'The site has paused two-factor challenges. Your factor is kept, and remember-me remains unavailable for enrolled accounts.');
+- เพิ่มแล้ว define('_US_2FAM_UNAVAILABLE', 'Two-factor setup or management is unavailable. Please contact the site administrator.');
+- เพิ่มแล้ว define('_US_2FAM_STARTAGAIN', 'Setup expired or the account changed. Enter your password to start setup again.');
+- เพิ่มแล้ว define('_US_2FAM_BADPASSWORD', 'Your current password was not accepted.');
+- เพิ่มแล้ว define('_US_2FAM_RESET', 'Reset this user’s two-factor authentication');
+- เพิ่มแล้ว define('_US_2FAM_STATUS_NONE', 'Not enrolled');
+- เพิ่มแล้ว define('_US_2FAM_STATUS_TOTP', 'Authenticator app enrolled');
+- เพิ่มแล้ว define('_US_2FAM_STATUS_EMAIL', 'E-mail codes enrolled');
+- เพิ่มแล้ว define('_US_2FAM_STATUS_UNAVAILABLE', 'Status unavailable');
+- เพิ่มแล้ว define('_US_2FAM_RESET_HELP', 'This disables the user’s second factor, whichever method they enrolled, and revokes their recovery codes and remember-me cookies. Existing signed-in sessions remain active. Enter your own administrator password to confirm.');
+- เพิ่มแล้ว define('_US_2FAM_RESET_DONE', 'The user’s two-factor authentication was reset.');
+- เพิ่มแล้ว define('_US_2FAM_BACK', 'Back to account');
+- เพิ่มแล้ว define('_US_2FAM_DONE', 'Two-factor authentication is enabled.');
+- เพิ่มแล้ว define('_US_2FAM_REPLACED', 'Previous recovery codes have been revoked.');
+- เพิ่มแล้ว define('_US_2FAM_NOTICE_SUBJECT', '%s: two-factor authentication changed');
+- เพิ่มแล้ว define('_US_2FAM_NOTICE_BODY', 'Two-factor authentication or recovery codes were changed for your account at %s from %s. If this was not you, contact the site administrator.');
+- เพิ่มแล้ว define('_US_2FAM_RESET_SUBJECT', '%s: an administrator reset your two-factor authentication');
+- เพิ่มแล้ว define('_US_2FAM_RESET_BODY', 'An administrator disabled your second factor and revoked its recovery codes at %s from %s. Existing signed-in sessions remain active. Sign in and set up two-factor authentication again. Contact the site administrator if this was unexpected.');
+
+/upgrade/language/english/twofactor.php (ไฟล์ใหม่)
+- เพิ่มแล้ว define('_XOOPS_UPGRADE_TWOFACTOR_SODIUM_OK', 'Sodium is available for two-factor authentication.');
+- เพิ่มแล้ว define('_XOOPS_UPGRADE_TWOFACTOR_SODIUM_MISSING', 'Two-factor authentication requires the PHP sodium extension. Enable it for the web server and reload this page. Without it, setup and authenticator-code verification are unavailable; enrolled users need a recovery code or an administrator reset. Upgrading can continue with two-factor authentication off.');
+
+/htdocs/install/language/english/twofactor.php
+- เพิ่มแล้ว define('TWOFACTOR_SODIUM', 'Sodium extension: required for two-factor authentication');
+- เพิ่มแล้ว define('TWOFACTOR_SODIUM_MSG', 'Enable the PHP sodium extension for the web server and reload this page before enabling two-factor authentication. Without it, setup and authenticator-code verification are unavailable. Installation can continue with two-factor authentication off.');
+
+================================
+2026/09: Version 2.7.4-Beta1
+================================
+/htdocs/modules/system/language/english/menus/menus.php (ไฟล์ใหม่ — ป้ายกำกับส่วนหน้าของเมนูระบบเริ่มต้น)
+- ย้ายมาจาก /htdocs/modules/system/language/english/admin/menus.php โดยค่าไม่เปลี่ยนแปลง:
+  define('MENUS_HOME', 'Home');
+  define('MENUS_ADMIN', 'Administration');
+  define('MENUS_ACCOUNT', 'Account');
+  define('MENUS_ACCOUNT_EDIT', 'Edit Account');
+  define('MENUS_ACCOUNT_LOGIN', 'Login');
+  define('MENUS_ACCOUNT_LOGOUT', 'Logout');
+  define('MENUS_ACCOUNT_REGISTER', 'Sign Up');
+  define('MENUS_ACCOUNT_MESSAGES', 'Messages');
+  define('MENUS_ACCOUNT_NOTIFICATIONS', 'Notifications');
+  define('MENUS_ACCOUNT_TOOLBAR', 'Toolbar');
+  (ถูกกำหนดค่าตอนแสดงผลจากชื่อเรื่องที่ตั้งค่าโดย include/menu_seed.php การแปลให้ใส่ไว้ใน
+  language/<lang>/menus/menus.php ดู menus.dist.php)
+
+/htdocs/modules/system/language/english/admin/users.php
+- เพิ่มแล้ว define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'No such user');
+  (ถูกใช้งานโดย admin/users/main.php ตั้งแต่เวอร์ชัน 2.5 แต่ไม่เคยถูกกำหนดค่า; PHP 8
+  จึงแสดงข้อผิดพลาดค่าคงที่ที่ไม่ได้กำหนดแทนการเปลี่ยนเส้นทาง)
+
+================================
+2026/08: Version 2.7.3-Final
+================================
+/htdocs/language/english/user.php
+- เพิ่มแล้ว define('_US_SURETOLOGOUT', 'Are you sure you want to log out?');
+  (การออกจากระบบตอนนี้จะขอการยืนยันเมื่อคำขอไม่มีโทเคนเซสชัน)
+
+================================
+2026/08: Version 2.7.3-RC1
+================================
+/htdocs/class/xoopseditor/sceditor/language/english.php (ไฟล์ใหม่ — ตัวแก้ไข SCEditor)
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR', 'SCEditor (BBCode)');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_STRIKE', 'Strikethrough');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_LEFT', 'Align left');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_CENTER', 'Align center');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_RIGHT', 'Align right');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_SIZE', 'Font Size');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_SIZE_PROMPT', 'Size (%s):');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_EMAIL', 'Email');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_EMAIL_PROMPT', 'Email address:');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_SITEURL', 'Site URL');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_SITEURL_PROMPT', 'Site-relative path:');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_QUOTE', 'Quote');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_CODE', 'Code');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_LIST', 'Bulleted list');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_IMAGE', 'Image');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_IMAGE_PROMPT', 'Image URL:');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_YOUTUBE', 'YouTube');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_YOUTUBE_PROMPT', 'YouTube URL or video ID:');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Width:');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Height:');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki link');
+- เพิ่มแล้ว define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki page:');
+
+================================
+2026/07: Version 2.7.1-Final
+================================
+/htdocs/themes/xbootstrap5/language/english/main.php
+- เพิ่มแล้ว define('THEME_COMMENT_OPTIONS', 'Comment View Options');
+  (มีอยู่แล้วใน themes/xswatch5 เพิ่มที่นี่เพื่อความสอดคล้องกัน)
+
+ค่าคงที่ของข้อความส่วนตัวถูกเปลี่ยนชื่อเป็นคำนำหน้ามาตรฐาน _MD_ / _AM_ / _MI_
+ค่าภาษาอังกฤษไม่เปลี่ยนแปลง ดังนั้นผู้แปลจึงเพียงแค่เปลี่ยนชื่อค่าคงที่ในไฟล์ของตนเอง
+ไม่จำเป็นต้องแปลใหม่
+
+/htdocs/language/english/pmsg.php
+- เปลี่ยนชื่อแล้ว _PM_* -> _MD_PM_* (35 ค่าคงที่, เช่น _PM_DELETED -> _MD_PM_DELETED)
+
+/htdocs/modules/pm/language/english/main.php
+- เปลี่ยนชื่อแล้ว _PM_* -> _MD_PM_* (69 ค่าคงที่, เช่น _PM_DELETED -> _MD_PM_DELETED)
+
+/htdocs/modules/pm/language/english/admin.php
+- เปลี่ยนชื่อแล้ว _PM_AM_* -> _AM_PM_* (8 ค่าคงที่, เช่น _PM_AM_PRUNE -> _AM_PM_PRUNE)
+
+/htdocs/modules/pm/language/english/modinfo.php
+- เปลี่ยนชื่อแล้ว _PM_MI_* -> _MI_PM_* (18 ค่าคงที่, เช่น _PM_MI_NAME -> _MI_PM_NAME)
+
+================================
+2026/05/17: Version 2.7.1-Betas/RC1
+================================
+/htdocs/modules/system/language/english/admin/blocksadmin.php
+- เพิ่มแล้ว define('_AM_SYSTEM_BLOCKS_INVALID_CLONE', 'Invalid block parameters.');
+
+================================
+30/03/2568: เวอร์ชัน 2.7.0-Betas (เปิดตัวก่อนหน้านี้เป็น 2.5.12-Betas)
+================================
+/htdocs/install/language/english/install.php
+- เพิ่มแล้ว define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
+- เพิ่มแล้ว define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+/htdocs/modules/system/language/english/admin/modulesadmin.php
+- เพิ่มแล้ว define('_AM_SYSTEM_MODULES_CONFIG_DATA_INVALID', ' ERROR: Skipped malformed config entry %s. ');
+
+/htdocs/modules/system/ภาษา/english/admin.php
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS', 'เมนู');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_DESC', 'จัดการเมนูการนำทางไซต์');
+
+/htdocs/modules/system/language/english/modinfo.php
+- เพิ่มแล้ว define('_MI_SYSTEM_MENUS_ACTIVE', 'เปิดใช้งานระบบเมนู');
+- เพิ่มแล้ว define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'เปิดใช้งานระบบการจัดการเมนูในตัวสำหรับการนำทางไซต์');
+
+/htdocs/modules/system/ language/english/admin/menus.php (ไฟล์ใหม่)
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_NAV_MAIN', 'ตัวจัดการเมนู');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_NAV_BACK', 'กลับสู่รายการเมนู');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_NAV_CATEGORY', 'มุมมองหมวดหมู่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_NAV_TIPS', '<strong>เคล็ดลับ:</strong><ul>...');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ACTIVE', 'ใช้งานอยู่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ACTIVE_YES', 'เปิดใช้งาน');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ACTIVE_NO', 'ปิดการใช้งาน');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_SAVED', 'บันทึกเรียบร้อยแล้ว');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_DELETED', 'ลบเรียบร้อยแล้ว');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ORDER_SAVED', 'บันทึกคำสั่งซื้อแล้ว');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_LISTCAT', 'รายการหมวดหมู่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_LISTITEM', 'รายการรายการ');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ADDCAT', 'เพิ่มหมวดหมู่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_EDITCAT', 'แก้ไขหมวดหมู่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_DELCAT', 'ลบหมวดหมู่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_CATTITLE', 'ชื่อหมวดหมู่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_CATTITLE_DESC', 'สามารถใช้ชื่อคงที่ของภาษา (เช่น MENUS_HOME) ที่นี่เพื่อให้ป้ายกำกับสามารถแปลได้');
+เครื่องมือค้นหา
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_CATPREFIX', 'คำนำหน้า (HTML)');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_CATPREFIX_DESC', 'มาร์กอัปเพิ่มเติมที่แสดงก่อนชื่อหมวดหมู่ เช่น ไอคอน Font Awesome');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_CATSUFIX', 'คำต่อท้าย (HTML)');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_CATSUFFIX_DESC', 'มาร์กอัปเพิ่มเติมที่แสดงหลังชื่อหมวดหมู่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_CATURL', 'URL');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_CATURL_DESC', 'ลิงก์สำหรับหมวดหมู่นั้นเอง เช่น "index.php" หรือ URL ที่สมบูรณ์');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_CATTARGET', 'เป้าหมายลิงก์');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_CATPOSITION', 'ตำแหน่ง');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_DELCAT_CONFIRM', 'คุณแน่ใจหรือไม่ว่าต้องการลบหมวดหมู่ "%s" และรายการทั้งหมดในหมวดหมู่นั้น?');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ADDITEM', 'เพิ่มรายการ');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_EDITITEM', 'แก้ไขรายการ');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_DELITEM', 'ลบรายการ');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMTITLE', 'ชื่อรายการ');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMTITLE_DESC', 'สามารถใช้ชื่อคงที่ของภาษาได้ที่นี่เพื่อให้ป้ายกำกับสามารถแปลได้');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMPREFIX', 'คำนำหน้า (HTML)');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMPREFIX_DESC', 'มาร์กอัปเพิ่มเติมที่แสดงก่อนชื่อรายการ เช่น ไอคอน Font Awesome');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMSUFFIX', 'คำต่อท้าย (HTML)');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMSUFFIX_DESC', 'มาร์กอัปเพิ่มเติมที่แสดงหลังชื่อรายการ รองรับตัวยึดตำแหน่ง <{xoInboxCount}>');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMURL', 'URL');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMTARGET', 'เป้าหมายลิงก์');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMPOSITION', 'ตำแหน่ง');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMPARENT', 'รายการหลัก');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ITEMCATEGORY', 'หมวดหมู่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_DELITEM_CONFIRM', 'คุณแน่ใจหรือไม่ว่าต้องการลบรายการ "%s" และรายการย่อย?');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_TARGET_SELF', 'หน้าต่างเดียวกัน');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_TARGET_BLANK', 'หน้าต่างใหม่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_CATEGORY', 'กลุ่มที่สามารถเห็นหมวดหมู่นี้');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_CATEGORY_DESC', 'ผู้ใช้จะต้องมีสิทธิ์เข้าถึงหมวดหมู่ก่อนที่รายการใด ๆ จะปรากฏให้เห็น');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_ITEM', 'กลุ่มที่สามารถเห็นรายการนี้');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_ITEM_DESC', 'การตรวจสอบการอนุญาตรายการหลังจากการอนุญาตหมวดหมู่หลัก');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_CATNOTFOUND', 'ไม่พบหมวดหมู่');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_CATPROTECTED', 'ไม่สามารถลบหมวดหมู่ที่ได้รับการป้องกัน');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_CATINACTIVE', 'ไม่สามารถเปิดใช้งานได้: หมวดหมู่ไม่ได้ใช้งาน');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_ITEMNOTFOUND', 'ไม่พบรายการ');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_ITEMPROTECTED', 'ไม่สามารถลบรายการที่ได้รับการป้องกัน');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_ITEMPARENT', 'เลือกรายการหลักไม่ถูกต้อง');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_ITEMCYCLE', 'ไม่สามารถตั้งค่าพาเรนต์: มันจะสร้างการอ้างอิงแบบวงกลม');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_ITEMDEPTH', 'เกินความลึกของการซ้อนสูงสุด (3 ระดับ)');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_PARENTINACTIVE', 'ไม่สามารถเปิดใช้งานได้: รายการหลักไม่ได้ใช้งาน');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_NOITEMS', 'ไม่มีรายการเมนูย่อยในหมวดหมู่นี้');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_ITEMEDIT', 'เปิดใช้งานรายการนี้ก่อนที่จะแก้ไข');
+- เพิ่มแล้ว define('_AM_SYSTEM_MENUS_ERROR_ITEMDISABLE', 'เปิดใช้งานรายการนี้ก่อนที่จะลบ');
+- เพิ่มแล้ว define('MENUS_HOME', 'บ้าน');
+- เพิ่มแล้ว define('MENUS_ADMIN', 'การดูแลระบบ');
+- เพิ่มแล้ว define('MENUS_ACCOUNT', 'บัญชี');
+- เพิ่มแล้ว define('MENUS_ACCOUNT_EDIT', 'แก้ไขบัญชี');
+- เพิ่มแล้ว define('MENUS_ACCOUNT_LOGIN', 'เข้าสู่ระบบ');
+- เพิ่มแล้ว define('MENUS_ACCOUNT_LOGOUT', 'ออกจากระบบ');
+- เพิ่มแล้ว define('MENUS_ACCOUNT_REGISTER', 'สมัคร');
+- เพิ่มแล้ว define('MENUS_ACCOUNT_MESSAGES', 'ข้อความ');
+- เพิ่มแล้ว define('MENUS_ACCOUNT_NOTIFICATIONS', 'การแจ้งเตือน');
+- เพิ่มแล้ว define('MENUS_ACCOUNT_TOOLBAR', 'แถบเครื่องมือ');
+
+/htdocs/modules/system/constants.php
+- เพิ่มแล้ว define('XOOPS_SYSTEM_MENUS', 19);
+
+/htdocs/modules/system/ภาษา/english/blocks.php
+-เพิ่มแล้ว define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "บล็อก 'กำลังรอเนื้อหา' เลิกใช้แล้วตั้งแต่ XOOPS 2.5.11 โปรดใช้โมดูลรอ");
+
+/htdocs/install/ภาษา/english/welcome.php
+- อัปเดตเวอร์ชัน PHP และ MySQL
+
+/htdocs/modules/pm/language/english/main.php
+- เพิ่มแล้ว define('_MD_PM_EMAIL_DESC', 'เรียน %s นี่คือข้อความที่ถ่ายโอนจากบัญชีของคุณที่ ' . $GLOBALS['xoopsConfig']['sitename']);
+ลิงก์
+- เพิ่มแล้ว define('_MD_PM_EMAIL_DESC', 'เรียน %s นี่คือข้อความที่ถ่ายโอนจากบัญชีของคุณที่ ' . $GLOBALS['xoopsConfig']['sitename']);
+
+/htdocs/ภาษา/english/user.php
+- อัปเดตแล้ว define('_US_SORRYNOTFOUND', 'ขออภัย ไม่พบข้อมูลผู้ใช้ที่เกี่ยวข้อง');
+- อัปเดตแล้ว define('_US_SORRYNOTFOUND', 'หากบัญชีตรงกับข้อมูลที่ให้ไว้ เราจะดำเนินการตามคำขอของคุณ หากคุณไม่ได้รับอีเมลในไม่ช้า โปรดตรวจสอบโฟลเดอร์สแปมของคุณหรือติดต่อผู้ดูแลไซต์');
+
+- อัปเดตแล้ว define('_US_PWDMAILED', 'รหัสผ่านสำหรับ %s ส่งทางไปรษณีย์');
+- อัปเดตแล้ว define('_US_PWDMAILED', 'หากมีบัญชีสำหรับอีเมลนี้ คุณจะได้รับคำแนะนำในการรีเซ็ตรหัสผ่าน ตรวจสอบโฟลเดอร์สแปมของคุณหากจำเป็น หรือติดต่อผู้ดูแลไซต์');
+
+- อัปเดตแล้ว define('_US_CONFMAIL', 'อีเมลยืนยันสำหรับ %s ส่งทางไปรษณีย์');
+- อัปเดตแล้ว define('_US_CONFMAIL', 'หากมีบัญชีสำหรับอีเมลนี้ คุณจะได้รับคำแนะนำในการรีเซ็ตรหัสผ่าน ตรวจสอบโฟลเดอร์สแปมของคุณหากจำเป็น หรือติดต่อผู้ดูแลไซต์');
+
+/htdocs/class/xoopseditor/tinymce5/ภาษา/english.php
+- เปลี่ยนชื่อ _XOOPS_EDITOR_TINYMCE_LANGUAGE5 เป็น _XOOPS_EDITOR_TINYMCE5_LANGUAGE
+
+/htdocs/modules/system/themes/transition/ language/english/admin.php
+- เปลี่ยนชื่อ _OXYGEN_Server_API เป็น _OXYGEN_SERVER_API
+
+/htdocs/modules/system/language/english/admin/preferences.php.
+- เพิ่มแล้ว define('_MD_AM_SENDMAIL_NOT_FOUND', 'ไม่พบไบนารีของ Sendmail โปรดตรวจสอบการกำหนดค่าเซิร์ฟเวอร์ของคุณ');
+- เพิ่มแล้ว define('_MD_AM_SENDMAIL_HELP_MISSING_BIN', 'ไม่พบไบนารีที่เข้ากันได้กับ sendmail ที่ถูกต้อง ติดตั้ง MTA (เช่น Postfix, msmtp) หรือเปลี่ยนเป็น SMTP ในการตั้งค่า');
+
+/htdocs/modules/system/ language/english/admin/users.php
+- เพิ่มแล้ว define('_AM_SYSTEM_USERS_UNKNOWN_GROUP', 'กลุ่มที่ไม่รู้จัก');
+
+/htdocs/modules/system/language/english/comment.php
+- เพิ่มแล้ว define('_CM_ADDCOMMENT', 'เพิ่มความคิดเห็น');
+
+
+/htdocs/install/ภาษา/english/install.php
+- เพิ่มแล้ว define('_WEBSITE_NAME', 'ไซต์ XOOPS');
+- เพิ่มแล้ว define('_WEBSITE_SLOGAN', 'ใช้มันสิ!');
+- เพิ่มแล้ว define('_WEBSITE_META_KEYWORDS', 'xoops, กรอบงานแอปพลิเคชันเว็บ, cms, ระบบจัดการเนื้อหา');
+- เพิ่มแล้ว define('_WEBSITE_FOOTER', "ขับเคลื่อนโดย XOOPS © 2001-{X_YEAR} <a href='https://xoops.org' rel='external' title='The XOOPS Project'>The XOOPS Project</a>");
+- เพิ่มแล้ว define('_WEBSITE_COPYRIGHT', 'ลิขสิทธิ์© 2001-{X_YEAR}');
+- เพิ่มแล้ว define('_WEBSITE_DESCRIPTION', 'XOOPS เป็นสคริปต์พอร์ทัลโอเพ่นซอร์สที่ใช้ Object Oriented แบบไดนามิกที่เขียนด้วย PHP');
+- เพิ่มแล้ว define('_WEBSITE_CENSOR_REPLACE', 'OOPS');
+
+
+================================
+2023/10/01: เวอร์ชัน 2.5.11-รอบชิงชนะเลิศ
+================================
+/ภาษา/english/uploader.php
+-เพิ่มแล้ว define('_ER_UP_MODE_NOT_CHANGED', 'อัปโหลดไฟล์แล้ว แต่ไม่สามารถเปลี่ยนโหมดได้');
+
+================================
+2023/10/01: เวอร์ชัน 2.5.11-RC3
+================================
+
+ไฟล์ที่เปลี่ยนแปลง:
+อัพเกรด/ภาษา/english/upgrade.php
+อัพเกรด/ภาษา/ภาษาอังกฤษ/smarty3.php
+
+htdocs/class/xoopseditor/tinymce/ภาษา/english.php
+- เพิ่มแล้ว define('_FAILGETIMG', 'ไม่สามารถรับภาพ %s');
+
+/htdocs/modules/system/language/english/modinfo.php
+- เพิ่มแล้ว define('_MI_DEFAULT_NOTIFICATION_METHOD_DISABLE', 'ปิดการใช้งานชั่วคราว');
+- เพิ่มแล้ว define('_MI_DEFAULT_NOTIFICATION_METHOD_EMAIL', 'อีเมล');
+- เพิ่มแล้ว define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'ข้อความส่วนตัว');
+
+/htdocs/modules/system/ภาษา/english/admin/preferences.php
+- เพิ่มแล้ว define('_MD_AM_DEFAULT_NOTIFICATION_METHOD', 'วิธีการแจ้งเตือนเริ่มต้น');
+- เพิ่มแล้ว define('_MD_AM_DEFAULT_NOTIFICATION_METHOD_DESC', 'สำหรับผู้ใช้ใหม่เมื่อพวกเขาสมัครรับการแจ้งเตือนจาก เช่น ฟอรัม');
+- เพิ่มแล้ว define('_MD_AM_MODULEPREF',
+
+
+================================
+2023/03/19: เวอร์ชัน 2.5.11-RC1
+================================
+
+ไฟล์ที่เปลี่ยนแปลง:
+htdocs/ภาษา/english/global.php
+- เพิ่มแล้ว define('_DB_QUERY_ERROR', 'แบบสอบถามล้มเหลว! SQL: %s - ข้อผิดพลาด: ');
+- เพิ่มแล้ว define('_PRINT', 'พิมพ์');
+- เพิ่มแล้ว define('_PDF', 'PDF');
+- เพิ่มแล้ว define('_OFF', 'ปิด');
+
+================================
+2021/09/02: เวอร์ชัน 2.5.11-เบต้า
+================================
+
+ไฟล์ที่เปลี่ยนแปลง:
+htdocs/ภาษา/english/admin.php
+- เพิ่มแล้ว define('_AD_WARNING_NO_XML', 'จำเป็นต้องมีส่วนขยาย PHP XML สำหรับฟังก์ชันนี้');
+
+htdocs/xoops_lib/modules/protector/ language/english/admin.php
+- เพิ่มแล้ว define('_AM_ADMINSTATS_LAST_MONTH', 'เดือนที่แล้ว');
+- เพิ่มแล้ว define('_AM_ADMINSTATS_LAST_WEEK', 'สัปดาห์ที่แล้ว');
+- เพิ่มแล้ว define('_AM_ADMINSTATS_LAST_DAY', 'วันสุดท้าย');
+- เพิ่มแล้ว define('_AM_ADMINSTATS_LAST_HOUR', 'ชั่วโมงสุดท้าย');
+
+htdocs/ภาษา/english/global.php
+- เพิ่มแล้ว define('_PRINT', 'พิมพ์');
+- เพิ่มแล้ว define('_PDF', 'PDF');
+- เพิ่มแล้ว define('_OFF', 'ปิด');
+- เปลี่ยนแปลงแล้ว define('_ON', 'เปิด'); //จาก 'บน'
+
+htdocs/ภาษา/english/global.php
+- เปลี่ยนแปลงแล้ว define('_SIZE', 'ขนาด'); //ขนาดตัวอักษร
+- เปลี่ยนแปลงแล้ว define('_FONT', 'แบบอักษร'); // ตระกูลฟอนต์
+- เปลี่ยนแปลงแล้ว define('_COLOR', 'สี'); //สีตัวอักษร
+
+htdocs/install/ภาษา/english/install.php
+- เพิ่มแล้ว define('ERR_COPY_CONFIG_FILE', 'ไม่สามารถคัดลอกไฟล์การกำหนดค่า %s');
+
+htdocs/install/ภาษา/english/welcome.php
+- เปลี่ยนเวอร์ชัน PHP และ MySQL ที่แนะนำ ลิงก์เปลี่ยนเป็น "https:"
+
+htdocs/modules/system/ภาษา/english/admin/preferences.php
+- เปลี่ยนแปลงแล้ว define('_MD_AM_SMTPHOSTDESC', 'ชื่อโฮสต์เดียวหรือหลายชื่อโฮสต์ที่คั่นด้วยเครื่องหมายอัฒภาค<br>คุณยังสามารถระบุพอร์ตที่แตกต่างกันสำหรับแต่ละโฮสต์ได้โดยใช้รูปแบบนี้: [ชื่อโฮสต์:พอร์ต] (เช่น "smtp1.example.com:25;smtp2.example.com")<br>คุณยังสามารถระบุประเภทการเข้ารหัสได้ เช่น: (เช่น "tls://smtp1.example.com:587;ssl://smtp2.example.com:465")<br>โฮสต์จะพยายามตามลำดับ');
+
+htdocs/modules/system/language/english/help/blocksadmin.html
+
+htdocs/modules/system/ภาษา/english/admin/modulesadmin.php
+- เปลี่ยนแปลงแล้ว define('_AM_SYSTEM_MODULES_ADMIN', 'การบริหารโมดูล XOOPS');
+
+ไฟล์ใหม่:
+htdocs/themes/xswatch4/language/english/main.php
+เริ่มเป็นสำเนาของ xswatch/language/english/main.php แล้ว:
+- เพิ่มแล้ว define('THEME_TOOLBAR_DEBUGMODE', 'โหมดดีบัก');
+- เพิ่มแล้ว define('THEME_TOOLBAR_THIS_MODULE', 'โมดูลนี้');
+- เพิ่มแล้ว define('THEME_PERMISSIONS_LEGEND', 'สิทธิ์ & คำอธิบาย');
+- เพิ่มแล้ว define('THEME_INBOX_ALERT', 'PM Alert');
+- เพิ่มแล้ว define('THEME_INBOX_LINK', 'คลิกที่นี่เพื่อดูกล่องจดหมายของคุณ!');
+- เพิ่มแล้ว define('THEME_EVENT_DOWNLOADS', 'การดาวน์โหลดกิจกรรม');
+- เพิ่มแล้ว define('THEME_FILE_NAME', 'ไฟล์');
+- เพิ่มแล้ว define('THEME_FILE_SIZE', 'ขนาด');
+- เพิ่มแล้ว define('THEME_CONTROL_NEXT', 'ถัดไป');
+- เพิ่มแล้ว define('THEME_CONTROL_PREVIOUS', 'ก่อนหน้า');
+
+htdocs/ภาษา/english/user.php
+- เพิ่มแล้ว define('_US_DESCRIPTIONMIN', 'ความยาวขั้นต่ำที่ต้องการ: %s');
+- เพิ่มแล้ว define('_US_DESCRIPTIONMAX', 'ความยาวสูงสุด: %s');
+
+htdocs/modules/system/ภาษา/english/admin/mailusers.php
+- เพิ่มแล้ว define('_AM_SYSTEM_MAILUSERS_MAILTAGS5', '{X_NAME} จะพิมพ์ชื่อหรือ uname ถ้าว่างเปล่า');
+
+htdocs/modules/system/ภาษา/english/admin/images.php
+- เพิ่มแล้ว define("_AM_SYSTEM_IMAGES_SCATDELNG", "ไม่สามารถลบหมวดหมู่นี้ได้");
+
+htdocs/modules/system/ภาษา/english/admin/modulesadmin.php
+- เพิ่มแล้ว define('_AM_SYSTEM_MODULES_INSTALL_THISMODULE', 'ผู้ดูแลระบบโมดูลนี้');
+
+ไฟล์ที่ถูกลบ:
+htdocs/modules/system/ภาษา/english/admin/users.php
+- ลบแล้ว define('_AM_SYSTEM_USERS_MODIFYUSER', 'แก้ไขผู้ใช้');
+- ลบแล้ว define('_AM_SYSTEM_USERS_DELUSER', 'ลบผู้ใช้');
+- ลบแล้ว define('_AM_SYSTEM_USERS_GO', 'Go!');
+
+================================
+29/04/2019: เวอร์ชัน 2.5.10 รอบชิงชนะเลิศ
+================================
+เพิ่ม/ลบคำจำกัดความ:
+htdocs/xoops_lib/modules/protector/ language/english/admin.php
+- เพิ่มแล้ว define('_AM_LABEL_BAN_BY_IP', 'แบน IP ในบันทึกที่ตรวจสอบ:');
+- เพิ่มแล้ว define('_AM_BUTTON_BAN_BY_IP', 'แบน IP!');
+- เพิ่มแล้ว define('_AM_JS_BANCONFIRM', 'แบน IP ตกลงไหม?');
+- เพิ่มแล้ว define('_AM_MSG_BANNEDIP', 'IP ถูกแบน');
+- เพิ่มแล้ว define('_AM_ADMINSTATS_TITLE', 'สรุปบันทึกการป้องกัน');
+
+htdocs/xoops_lib/modules/protector/ language/english/modinfo.php
+- เพิ่มการกำหนด($constpref . '_ADMINSTATS', 'ภาพรวม');
+- ​​เพิ่มการกำหนด($constpref . '_BANIP_TIME0DSC', 'เวลาระงับเป็นวินาทีสำหรับการแบน IP อัตโนมัติ');
+
+htdocs/ภาษา/english/uploader.php
+- เพิ่มแล้ว define('_ER_UP_INDEXNOTSET', 'พยายามดึงข้อมูลหลายไฟล์ ต้องตั้งค่าดัชนี');
+
+htdocs/ภาษา/english/admin.php
+- เพิ่มแล้ว define('_AD_WARNING_OLD_PHP', 'คำเตือน: พิจารณาอัปเกรดเป็น PHP เวอร์ชันใหม่กว่า แนะนำให้ใช้เวอร์ชัน %s หรือใหม่กว่า และจะต้องใช้ในเวอร์ชัน XOOPS ในอนาคต');
+
+คำจำกัดความที่เปลี่ยนแปลง
+htdocs/xoops_lib/modules/protector/ language/english/admin.php
+- เพิ่มแล้ว define('_AM_TXT_HOWTOCHANGEDB',"หากคุณต้องการเปลี่ยนคำนำหน้า,<br> แก้ไข %s/data/secure.php ด้วยตนเอง<br><br>define('XOOPS_DB_PREFIX', '<b>%s</b>');");
+
+htdocs/install/english/welcome.php
+- เปลี่ยนเวอร์ชัน PHP ที่แนะนำ เพิ่มส่วนหมายเหตุพิเศษสำหรับ SELinux
+
+/home/richard/sites/x258i/htdocs/Frameworks/moduleclasses/moduleadmin/ภาษา/ภาษาอังกฤษ/main.php
+- ในการกำหนด '_AM_MODULEADMIN_ADMIN_FOOTER' เปลี่ยนลิงก์ XOOPS เป็น 'https://xoops.org'
+
+ไฟล์ใหม่:
+ไม่มี
+
+===============================
+2017/08/01: เวอร์ชัน 2.5.9 รอบชิงชนะเลิศ
+===============================
+เพิ่ม/ลบคำจำกัดความ
+
+htdocs/Frameworks/moduleclasses/moduleadmin/ภาษา/ภาษาอังกฤษ/main.php
+- เพิ่มแล้ว define('_AM_MODULEADMIN_ABOUT_AMOUNT', 'จำนวน');
+- เพิ่มแล้ว define('_AM_MODULEADMIN_ABOUT_AMOUNT_TTL', 'โปรดป้อนจำนวนเงิน USD เช่น $25.00');
+- เพิ่มแล้ว define('_AM_MODULEADMIN_ABOUT_AMOUNT_CURRENCY', 'USD');
+- เพิ่มแล้ว define('_AM_MODULEADMIN_ABOUT_AMOUNT_SUGGESTED', '25.00');
+- เพิ่มแล้ว define('_AM_MODULEADMIN_ABOUT_AMOUNT_PATTERN', '\\$?[0-9]+(,[0-9]{3})*(\\.[0-9]{0,2})?$');
+- เพิ่มแล้ว define('_AM_MODULEADMIN_ABOUT_DONATE_IMG_ALT', 'บริจาคโดยใช้ PayPal หรือบัตรเครดิตหลักทางออนไลน์!');
+
+htdocs/install/ภาษา/english/install.php
+*หมายเหตุ* ตัวติดตั้งมีการเปลี่ยนแปลงอย่างมาก ดังนั้นไฟล์นี้จึงควรได้รับการตรวจสอบอย่างใกล้ชิด
+- เพิ่มแล้ว define("CURL_HTTP", "ไลบรารี URL ไคลเอ็นต์ (cURL)");
+- เพิ่มแล้ว define('XOOPS_COOKIE_DOMAIN_LABEL', 'โดเมนคุกกี้สำหรับเว็บไซต์');
+- เพิ่มแล้ว define('XOOPS_COOKIE_DOMAIN_HELP', 'โดเมนสำหรับตั้งค่าคุกกี้ อาจว่างเปล่า โฮสต์เต็มจาก URL (www.example.com) หรือโดเมนที่ลงทะเบียนโดยไม่มีโดเมนย่อย (example.com) เพื่อแชร์ข้ามโดเมนย่อย (www.example.com และ blog.example.com.)');
+- เพิ่มแล้ว define('INTL_SUPPORT', 'ฟังก์ชันสากล');
+- เพิ่มแล้ว define('XOOPS_SOURCE_CODE', "XOOPS บน GitHub");
+- เพิ่มแล้ว define('XOOPS_INSTALLING', 'กำลังติดตั้ง');
+- เพิ่มแล้ว define('XOOPS_ERROR_ENCOUNTERED', 'ข้อผิดพลาด');
+- เพิ่มแล้ว define('XOOPS_ERROR_SEE_BELOW', 'ดูข้อความด้านล่าง');
+- เพิ่มแล้ว define('MODULES_AVAILABLE', 'โมดูลที่มีจำหน่าย');
+- เพิ่มแล้ว define('INSTALL_THIS_MODULE', 'เพิ่ม %s');
+
+htdocs/install/ภาษา/english/finish.php
+- เปลี่ยนเพื่ออ้างอิงผู้ใช้ใหม่ไปที่ xoops.org สำหรับข้อมูลเกี่ยวกับโมดูลและธีม
+
+htdocs/ภาษา/english/global.php
+- เพิ่มแล้ว define('_UPLOAD', 'อัปโหลด');
+- เพิ่มแล้ว define('_SELECTFILES', 'เลือกไฟล์');
+- เพิ่มแล้ว define('_DROPFILESHERE', 'วางไฟล์ที่นี่');
+- เพิ่มแล้ว define('_RETRY', 'ลองอีกครั้ง');
+- เพิ่มแล้ว define('_OK', 'ตกลง');
+- เพิ่มแล้ว define('_FORMATPROGRESS', '{percent}% ของ {total_size}');
+- เพิ่มแล้ว define('_FAILUPLOAD', 'การอัปโหลดล้มเหลว!');
+- เพิ่มแล้ว define('_WAITINGFORRESPONSE', 'กำลังประมวลผล...');
+- เพิ่มแล้ว define('_PAUSED', 'หยุดชั่วคราว');
+- เพิ่มแล้ว define('_PROCESSINGDROPPEDFILES', 'กำลังประมวลผลไฟล์ที่ดร็อป...');
+- เพิ่มแล้ว define('_TYPEERROR', '{file} มีนามสกุลที่ไม่ถูกต้อง นามสกุลที่ถูกต้อง: {extensions}!');
+- เพิ่มแล้ว define('_SIZEERROR', '{file} ใหญ่เกินไป ขนาดไฟล์สูงสุดคือ {sizeLimit}!');
+- เพิ่มแล้ว define('_MINSIZEERROR', '{file} เล็กเกินไป ขนาดไฟล์ขั้นต่ำคือ {minSizeLimit}!');
+- เพิ่มแล้ว define('_EMPTYERROR', '{file} ว่างเปล่า โปรดเลือกไฟล์อีกครั้งโดยไม่มีมัน!');
+- เพิ่มแล้ว define('_NOFILESERROR', 'ไม่มีไฟล์ที่จะอัปโหลด!');
+- เพิ่มแล้ว define('_TOOMANYITEMSERROR', 'จะมีการอัปโหลดรายการมากเกินไป ({netItems}) ขีดจำกัดรายการคือ {itemLimit}!');
+- เพิ่มแล้ว define('_MAXHEIGHTIMAGEERROR', 'รูปภาพสูงเกินไป!');
+- เพิ่มแล้ว define('_MAXWIDTHIMAGEERROR', 'รูปภาพกว้างเกินไป!');
+- เพิ่มแล้ว define('_MINHEIGHTIMAGEERROR', 'รูปภาพไม่สูงพอ!');
+- เพิ่มแล้ว define('_MINWIDTHIMAGEERROR', 'รูปภาพไม่กว้างพอ!');
+- เพิ่มแล้ว define('_RETRYFAILTOOMANYITEMS', 'ลองอีกครั้งล้มเหลว - คุณถึงขีดจำกัดไฟล์ของคุณแล้ว!');
+- เพิ่มแล้ว define('_ONLEAVE', 'กำลังอัพโหลดไฟล์ หากคุณออกตอนนี้ การอัพโหลดจะถูกยกเลิก!');
+- เพิ่มแล้ว define('_UNSUPPORTEDBROWSERIOS8SAFARI', 'ข้อผิดพลาดที่ไม่สามารถกู้คืนได้ - เบราว์เซอร์นี้ไม่อนุญาตให้อัปโหลดไฟล์ใดๆ เนื่องจากข้อบกพร่องร้ายแรงใน iOS8 Safari โปรดใช้ iOS8 Chrome จนกว่า Apple จะแก้ไขปัญหาเหล่านี้!');
+
+htdocs/ภาษา/english/uploader.php
+- เพิ่มแล้ว define('_ER_UP_INISIZE', 'ไฟล์ที่อัปโหลดเกินคำสั่ง upload_max_filesize ใน php.ini');
+- เพิ่มแล้ว define('_ER_UP_FORMSIZE', 'ไฟล์ที่อัปโหลดเกินคำสั่ง MAX_FILE_SIZE ที่ระบุไว้ในรูปแบบ HTML');
+- เพิ่มแล้ว define('_ER_UP_PARTIAL', 'ไฟล์ที่อัปโหลดถูกอัปโหลดเพียงบางส่วนเท่านั้น');
+- เพิ่มแล้ว define('_ER_UP_NOFILE', 'ไม่มีการอัพโหลดไฟล์');
+- เพิ่มแล้ว define('_ER_UP_NOTMPDIR', 'ไม่มีโฟลเดอร์ชั่วคราว');
+- เพิ่มแล้ว define('_ER_UP_CANTWRITE', 'ไม่สามารถเขียนไฟล์ลงดิสก์');
+- เพิ่มแล้ว define('_ER_UP_EXTENSION', 'การอัปโหลดไฟล์หยุดโดยส่วนขยาย ดู phpinfo()');
+- เพิ่มแล้ว define('_ER_UP_UNKNOWN', 'ข้อผิดพลาดในการอัปโหลดที่ไม่รู้จัก');
+
+htdocs/ภาษา/english/user.php
+- ลบแล้ว define('_US_USECOOKIE', 'เก็บชื่อผู้ใช้ของฉันไว้ในคุกกี้เป็นเวลา 1 ปี');
+
+htdocs/modules/profile/ภาษา/english/admin.php
+- เพิ่มแล้ว define('_PROFILE_AM_CANNOTDEACTIVATEWEBMASTERS', 'คุณไม่สามารถปิดการใช้งานบัญชีผู้ดูแลเว็บได้');
+
+htdocs/modules/system/ภาษา/english/admin/comments.php
+- เพิ่มแล้ว define('_MP_DELETECOUNT', 'จำนวนสมาชิกในกลุ่มมากเกินไป ( > 4,000) ');
+
+htdocs/modules/system/ภาษา/english/admin/userrank.php
+- เพิ่มแล้ว define('_AM_SYSTEM_USERRANK_ERROR', 'ข้อผิดพลาด');
+
+อัพเกรด/ภาษา/english/upgrade.php
+- เพิ่มแล้ว define('_LANGUAGE', 'ภาษา');
+- เพิ่มแล้ว define('_SUPPORT', 'การสนับสนุน');
+- เพิ่มแล้ว define('_XOOPS_SOURCE_CODE', 'XOOPS บน GitHub');
+- เพิ่มแล้ว define('_PATCH_COUNT', 'ชุดแพทช์');
+- เพิ่มแล้ว define('_USERNAME_PLACEHOLDER', 'ชื่อผู้ใช้ของคุณ');
+- เพิ่มแล้ว define('_PASSWORD_PLACEHOLDER', 'รหัสผ่านของคุณ');
+- เพิ่มแล้ว define('_CONTINUE', 'ดำเนินการต่อ');
+- เพิ่มแล้ว define('XOOPS_ERROR_ENCOUNTERED', 'ข้อผิดพลาด');
+- เพิ่มแล้ว define('XOOPS_ERROR_SEE_BELOW', 'ดูข้อความด้านล่าง');
+
+htdocs/themes/xbootstrap/ language/english/main.php
+- เพิ่มแล้ว define("THEME_USER_WELCOME", "ยินดีต้อนรับ");
+
+ไฟล์ใหม่:
+- htdocs/modules/system/themes/transition/ language/english/admin.php
+- htdocs/modules/system/themes/transition/ language/english/localsupport.php
+
+- อัพเกรด/ภาษา/ภาษาอังกฤษ/
+*หมายเหตุ* รหัสอัปเกรดมีการเปลี่ยนแปลงอย่างมาก ดังนั้นไฟล์เหล่านี้ควรได้รับการตรวจสอบอย่างใกล้ชิด
+- ย้ายไฟล์ภาษาแพตช์ทั้งหมดจากไดเร็กทอรีแพตช์เพื่ออัปเกรด/ภาษา/*
+  เช่น อัพเกรด/upd-2.0.18-to-2.3.0/ภาษา/english.php กลายเป็น
+  อัพเกรด/ภาษา/ภาษาอังกฤษ/upd-2.0.18-to-2.3.0.php
+
+- อัพเกรด/ภาษา/ภาษาอังกฤษ/support.php (เหมือนกับ htdocs/install/ language/english/support.php)
+- อัพเกรด/ภาษา/english/welcome.php
+
+===============================
+27/05/2559: เวอร์ชัน 2.5.8
+===============================
+เพิ่ม/ลบคำจำกัดความ
+
+/install/ภาษา/english/install.php
+/modules/system/ภาษา/english/admin/modulesadmin.php
+- เพิ่มแล้ว define('_AM_SYSTEM_MODULES_INSTALL_MORE', "ติดตั้งโมดูลเพิ่มเติม");
+
+/modules/system/ภาษา/english/admin/users.php
+กำหนด('_AM_SYSTEM_USERS_ACTIVATE', 'เปิดใช้งานผู้ใช้');
+
+/modules/system/ภาษา/english/blocks.php
+กำหนด('_MB_SYSTEM_BLOCK_HEIGHT',"ความสูงของบล็อก (เส้น)");
+
+ติดตั้ง/ภาษา/english/install.php
+กำหนด('CHMOD_CHGRP_REPEAT', 'ลองอีกครั้ง');
+กำหนด('CHMOD_CHGRP_IGNORE', 'ใช้ต่อไป');
+กำหนด('CHMOD_CHGRP_ERROR', 'ตัวติดตั้งอาจไม่สามารถเขียนไฟล์การกำหนดค่า %1$s.<p>PHP กำลังเขียนไฟล์ภายใต้ผู้ใช้ %2$s และกลุ่ม %3$s.<p>สิ่งที่เลวร้าย
+
+คำจำกัดความที่เปลี่ยนแปลง
+xoops_lib/modules/protector/ภาษา/ภาษาอังกฤษ/modinfo.php
+กำหนด($constpref . '_HIJACK_TOPBITDSC', ...
+
+/modules/system/themes/default/ language/english/admin.php
+กำหนด('_OXYGEN_CODESVN', 'ที่เก็บโค้ด');
+
+ติดตั้ง/ภาษา/english/install.php
+กำหนด('SAVED_MAINFILE', 'บันทึกการตั้งค่าแล้ว');
+กำหนด('ERR_NEED_WRITE_ACCESS', 'เซิร์ฟเวอร์จะต้องได้รับสิทธิ์ในการเขียนไฟล์และโฟลเดอร์ต่อไปนี้<br />(เช่น <em>chmod 775 directory_name</em> บนเซิร์ฟเวอร์ UNIX/LINUX)<br />หากไม่พร้อมใช้งานหรือสร้างไม่ถูกต้อง โปรดสร้างด้วยตนเองและตั้งค่าการอนุญาตที่เหมาะสม');
+กำหนด('ERR_COPY_MAINFILE', 'ไม่สามารถคัดลอกไฟล์การแจกจ่ายไปที่ %s');
+Defin('ERR_WRITE_MAINFILE', 'ไม่สามารถเขียนลงใน %s ได้ โปรดตรวจสอบการอนุญาตของไฟล์แล้วลองอีกครั้ง');
+กำหนด('ERR_READ_MAINFILE', 'ไม่สามารถเปิด %s เพื่ออ่านได้');
+
+/modules/system/themes/zetadigme/ language/english/admin.php
+กำหนด('_MD_CODESVN', 'ที่เก็บโค้ด');
+
+ไฟล์ใหม่:
+/ภาษา/english/stopwords.php
+/ภาษา/english/xmf.php
+
+ตัวอย่างคลาส XoopsMailerLocal ที่อัปเดตแล้ว:
+htdocs/ภาษา/english/xoopsmailerlocal.php
+
+===============================
+2557/06/57: เวอร์ชัน 2.5.7 รอบชิงชนะเลิศ
+===============================
+เพิ่ม/ลบคำจำกัดความ
+
+/install/ภาษา/english/install.php
+- เพิ่มแล้ว define('WRITTEN_LICENSE', "เขียน XOOPS %s รหัสลิขสิทธิ์: <strong>%s</strong>");
+
+===============================
+2014/03/18: เวอร์ชัน 2.5.7 RC1
+===============================
+เพิ่ม/ลบคำจำกัดความ
+
+/modules/system/ภาษา/english/admin.php
+- เพิ่มแล้ว define('_AM_SYSTEM_USAGE',"การใช้งาน");
+- เพิ่มแล้ว define('_AM_SYSTEM_ACTIVE', "ใช้งานอยู่");
+
+
+===============================
+2555/04/58: เวอร์ชัน 2.5.5
+===============================
+เพิ่ม/ลบคำจำกัดความ
+
+/Frameworks/moduleclasses/moduleadmin/ภาษา/english/main.php
+- เพิ่มแล้ว define("_AM_MODULEADMIN_HOME", "บ้าน");
+- เพิ่มแล้ว define("_AM_MODULEADMIN_DASHBOARD", "แดชบอร์ด");
+- เพิ่มแล้ว define("_AM_MODULEADMIN_ABOUT", "เกี่ยวกับ");
+- เพิ่มแล้ว define("_AM_MODULEADMIN_PERMISSIONS", "สิทธิ์");
+- เพิ่มแล้ว define("_AM_MODULEADMIN_ABOUT_RELEASEDATE", "ปล่อยแล้ว: ");
+- เพิ่มแล้ว define("_AM_MODULEADMIN_ABOUT_AUTHOR", "ผู้เขียน: ");
+- เพิ่มแล้ว define("_AM_MODULEADMIN_ABOUT_CREDITS", "เครดิต: ");
+- เพิ่มแล้ว define("_AM_MODULEADMIN_ABOUT_LICENSE","ใบอนุญาต: ");
+- เพิ่มแล้ว define("_AM_MODULEADMIN_ABOUT_AUTHOR_NAME", "ชื่อผู้แต่ง: ");
+- เพิ่มแล้ว define("_AM_MODULEADMIN_ABOUT_AUTHOR_INFO", "ข้อมูลผู้เขียน");
+- เพิ่มแล้ว define("_AM_MODULEADMIN_ADMIN_FOOTER", "<div class='center smallsmall italic pad5'>โมดูลนี้ได้รับการดูแลโดย <a class='tooltip' rel='external' href='http://xoops.org/' title='Visit XOOPS Community'>XOOPS Community</a></div>");
+
+/ภาษา/english/calendar.php
+- เพิ่มแล้ว define("_CAL_FORMAT", "Y-m-d");
+
+/xoops_lib/modules/protector/ภาษา/ภาษาอังกฤษ/modinfo.php
+
+- เพิ่มการกำหนด($constpref"_ADMINHOME","บ้าน");
+- เพิ่มการกำหนด($constpref"_ADMINABOUT", "เกี่ยวกับ");
+- เพิ่มการกำหนด($constpref.'_STOPFORUMSPAM_ACTION','หยุดสแปมฟอรัม');
+- เพิ่มการกำหนด($constpref.'_STOPFORUMSPAM_ACTIONDSC','ตรวจสอบข้อมูล POST กับผู้ส่งอีเมลขยะที่ลงทะเบียนในฐานข้อมูล www.stopforumspam.com ต้องใช้ php CURL lib.');
+
+
+/install/ภาษา/english/install.php
+- เพิ่มแล้ว define( "FILTER_FUNCTIONS", "ฟังก์ชันตัวกรอง");
+
+/ภาษา/english/global.php
+- เพิ่มแล้ว define('_DBDATESTRING', 'Ymd');
+- เพิ่มแล้ว define('_DBTIMESTRING', 'H:i:s');
+- เพิ่มแล้ว define('_DBTIMESTAMPSTRING', 'Y-m-d H:i:s');
+
+/ภาษา/english/pmsg.php
+- เพิ่มแล้ว define('_MD_PM_READ', 'อ่านแล้ว');
+
+/modules/system/ภาษา/english/admin.php
+- เพิ่มแล้ว define("_AM_SYSTEM_UNINSTALL","ถอนการติดตั้ง");
+
+ดูเพิ่มเติม:
+/modules/profile/docs/lang_diff.txt
+
+===============================
+11/11/2554: เวอร์ชัน 2.5.4
+===============================
+
+/Frameworks/moduleclasses/moduleadmin/ภาษา/english/main.php
+_AM_MODULEADMIN_CONFIG_DB
+_AM_MODULEADMIN_CONFIG_ADMIN
+
+===============================
+10/10/2554: เวอร์ชัน 2.5.4 RC
+===============================
+
+ไฟล์ใหม่:
+modules/pm/ language/english/help/help.html
+modules/profile/ language/english/help/help.html
+modules/protector/ language/english/help/help.html
+
+เพิ่ม/ลบคำจำกัดความ
+
+/ภาษา/english/pmsg.php
+ลบกำหนด('_MD_PM_READ', 'อ่านแล้ว');
+
+/ภาษา/english/user.php
+- เพิ่มแล้ว define('_US_SKYPE', 'Skype');
+- เพิ่มแล้ว define('_US_FACEBOOK', 'Facebook');
+
+/modules/pm/ language/english/main.php
+- เพิ่มแล้ว define("_MD_PM_RECEIVE", "RECEIVE");
+- เพิ่มแล้ว define("_MD_PM_POST","POST");
+- เพิ่มแล้ว define("_MD_PM_READBOX", "READBOX");
+- เพิ่มแล้ว define("_MD_PM_RSAVEBOX","Receive_SAVEBOX");
+- เพิ่มแล้ว define("_MD_PM_SENTBOX", "SENTBOX");
+- เพิ่มแล้ว define("_MD_PM_PSAVEBOX","Post_SAVEBOX");
+- เพิ่มแล้ว define("_MD_PM_SAVED", "บันทึกสำเร็จ");
+- เพิ่มแล้ว define("_MD_PM_TOC","จาก: ");
+- เพิ่มแล้ว define("_MD_PM_UID", "รหัสผู้ส่ง");
+
+/ภาษา/english/findurs.php
+- เพิ่มแล้ว define('_MA_USER_FACEBOOK', 'ลิงก์ Facebook'); //จะทำ
+- เพิ่มแล้ว define('_MA_USER_SKYPE', 'Skype Link');//สิ่งที่ต้องทำ
+
+/modules/pm/ language/english/modinfo.php
+- เพิ่มแล้ว define("_MI_PM_ABOUT", "เกี่ยวกับ");
+
+/modules/profile/ภาษา/english/admin.php
+- เพิ่มแล้ว define('_PROFILE_AM_ACTION', 'การกระทำ');
+
+/modules/profile/ language/english/modinfo.php
+- เพิ่มแล้ว define("_PROFILE_MI_ABOUT", "เกี่ยวกับ");
+- เพิ่มแล้ว define("_PROFILE_MI_HOME", "บ้าน");
+
+
+/modules/system/language/english/admin/preferences.php
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_GENERAL", "การตั้งค่าทั่วไป");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_USERSETTINGS", "การตั้งค่าข้อมูลผู้ใช้");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_METAFOOTER", "เมตาแท็กและส่วนท้าย");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_CENSOR", "ตัวเลือกการเซ็นเซอร์คำ");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_SEARCH", "ตัวเลือกการค้นหา");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_MAILER", "การตั้งค่าอีเมล");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_AUTHENTICATION", "ตัวเลือกการรับรองความถูกต้อง");*/
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_GENERAL", "ไม่ยุติธรรม");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_USERSETTINGS", "ไม่ยุติธรรม");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_METAFOOTER", "ไม่ยุติธรรม");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_CENSOR", "ไม่ยุติธรรม");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_SEARCH", "ไม่ยุติธรรม");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_MAILER", "ไม่ยุติธรรม");
+- ลบแล้ว define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_AUTHENTICATION", "ไม่ยุติธรรม");
+- ลบแล้ว define("_MD_AM_LOADINGIMG", "แสดงกำลังโหลด... รูปภาพ?");
+- ลบแล้ว define("_MD_AM_CHNGUTHEME", "เปลี่ยนธีมของผู้ใช้ทั้งหมด");
+
+/modules/system/ภาษา/english/admin/users.php
+- เพิ่มแล้ว define("_AM_SYSTEM_USERS_ACCEPT_EMAIL","ยอมรับอีเมลจากผู้ดูแลระบบ");
+
+- ลบแล้ว define("_AM_SYSTEM_USERS_NAV_MANAGER", "ตัวจัดการผู้ใช้");
+- ลบแล้ว define("_AM_SYSTEM_USERS_USERPOST","โพสต์ของผู้ใช้");
+- ลบแล้ว define("_AM_SYSTEM_USERS_STORIES", "เรื่องราว");
+- ลบแล้ว define("_AM_SYSTEM_USERS_COMMENTS","ความคิดเห็น");
+- ลบแล้ว define("_AM_SYSTEM_USERS_PTBBTSDIYT","กดปุ่มด้านล่างเพื่อซิงโครไนซ์ข้อมูลหากคุณคิดว่าข้อมูลโพสต์ของผู้ใช้ข้างต้นดูเหมือนจะไม่ระบุสถานะจริง");
+- ลบแล้ว กำหนด("_AM_SYSTEM_USERS_CNGTCOM">ไม่สามารถรับความคิดเห็นทั้งหมดได้");
+- ลบแล้ว define("_AM_SYSTEM_USERS_CNGTST","ไม่สามารถรับเรื่องราวทั้งหมดได้");
+- ลบแล้ว define("_AM_SYSTEM_USERS_LIST", "รายการ");
+- ลบแล้ว define("_AM_SYSTEM_USERS_USERPOST","โพสต์ของผู้ใช้");
+- ลบแล้ว define("_AM_SYSTEM_USERS_STORIES", "เรื่องราว");
+- ลบแล้ว define("_AM_SYSTEM_USERS_COMMENTS","ความคิดเห็น");
+- ลบแล้ว define("_AM_SYSTEM_USERS_PTBBTSDIYT","กดปุ่มด้านล่างเพื่อซิงโครไนซ์ข้อมูลหากคุณคิดว่าข้อมูลโพสต์ของผู้ใช้ข้างต้นไม่ได้ระบุสถานะจริง");
+- ลบแล้ว define("_AM_SYSTEM_USERS_CNGTCOM","ไม่สามารถรับความคิดเห็นทั้งหมดได้");
+- ลบแล้ว define("_AM_SYSTEM_USERS_CNGTST","ไม่สามารถรับเรื่องราวทั้งหมดได้");
+- ลบแล้ว define("_AM_SYSTEM_USERS_LIST", "รายการ");
+
+xoops_lib/modules/protector/ภาษา/english/admin.php
+- เพิ่มแล้ว define("_AM_ADV_REGISTERGLOBALS2","และวางในบรรทัดด้านล่าง:");
+
+ไฟล์ที่เปลี่ยนแปลง:
+
+/modules/system/ language/english/admin/users.php (Mamba)/
+/ภาษา/ภาษาอังกฤษ/mail_template/activated.tpl
+/ภาษา/ภาษาอังกฤษ/mail_template/adminactivate.tpl
+/ภาษา/อังกฤษ/mail_template/lostpass1.tpl
+/ภาษา/อังกฤษ/mail_template/lostpass2.tpl
+/ภาษา/ภาษาอังกฤษ/mail_template/register.tpl
+/ภาษา/ภาษาอังกฤษ/mail_template/welcome.tpl
+/modules/system/ภาษา/english/admin/avatars.php
+/modules/system/ภาษา/english/admin/banners.php
+/modules/system/ language/english/admin/blocksadmin.php
+/modules/system/language/english/admin/comments.php
+/modules/system/language/english/admin/preferences.php
+/modules/system/ language/english/admin/userrank.php
+/modules/system/ภาษา/english/admin/users.php
+/modules/system/ language/english/help/mailusers.html
+/modules/system/ language/english/help/preferences.html
+/modules/system/ภาษา/english/admin.php
+/modules/system/ภาษา/english/blocks.php
+/modules/system/ language/english/modinfo.php
+/modules/system/themes/default/ language/english/admin.php
+/modules/system/themes/zetadigme/ language/english/admin.php
+/themes/suico/ภาษา/english/main.php
+/themes/zetagenesis/ภาษา/english/main.php
+
+
+===============================
+5/10/2554: เวอร์ชัน 2.5.4 เบต้า
+===============================
+- อัปเดตคำแปลภาษาอังกฤษหลายคำ (DCrussader/Mamba)
+- ลบภาษา/english/calendar.php _CAL_DEF_DATE_FORMAT
+- ลบภาษา/english/calendar.php _CAL_TT_DATE_FORMAT
+- ลบโมดูล/ระบบ/ภาษา/ภาษาอังกฤษ/admin/users.php _AM_SYSTEM_USERS_NAV_MANAGER
+- ลบโมดูล/ระบบ/ภาษา/ภาษาอังกฤษ/admin/preferences.php _MD_AM_LOADINGIMG
+- ลบโมดูล/ระบบ/ภาษา/ภาษาอังกฤษ/admin/preferences.php _MD_AM_CHNGUTHEME
+- ลบโมดูล/pm/ภาษา/ภาษาอังกฤษ/admin/main.php _MD_PM_RECEIVE, _MD_PM_POST, _MD_PM_READBOX, _MD_PM_RSAVEBOX, _MD_PM_SENTBOX, _MD_PM_PSAVEBOX, _MD_PM_SAVED, _MD_PM_TOC
+- เพิ่ม /modules/profile/ language/english/admin.php _PROFILE_AM_ACTION
+- เพิ่ม /modules/profile/ language/english/main.php _PROFILE_MI_ABOUT
+- เพิ่ม /modules/profile/ language/english/main.php _PROFILE_MI_HOME
+- เพิ่ม /modules/pm/ language/english/modinfo.php _MI_PM_ABOUT
+- เพิ่มโมดูล/ระบบ/ภาษา/ภาษาอังกฤษ/admin/users.php _AM_SYSTEM_USERS_FACEBOOK, _AM_SYSTEM_USERS_SKYPE
+- เพิ่มภาษา/english/user.php _US_SKYPE, _US_FACEBOOK
+
+xoops_lib/modules/protector/ภาษา/ภาษาอังกฤษ/modinfo.php
+- เพิ่มการกำหนด($constpref.'_STOPFORUMSPAM_ACTION','หยุดสแปมฟอรัม');
+- เพิ่มการกำหนด($constpref.'_STOPFORUMSPAM_ACTIONDSC','ตรวจสอบข้อมูล POST กับผู้ส่งอีเมลขยะที่ลงทะเบียนในฐานข้อมูล www.stopforumspam.com ต้องใช้ php CURL lib.');
+
+
+
+===============================
+2554/09/59: เวอร์ชัน 2.5.2 RC
+===============================
+ - เพิ่มภาษา/english/misc.php _MSC_CLICK_TO_OPEN_IMAGE, _MSC_RESIZED_IMAGE, _MSC_ORIGINAL_IMAGE
+ - เพิ่มภาษา/english/pmsg.php _MD_PM_SURE_TO_DELETE, _MD_PM_READ
+ - เพิ่มโมดูล/pm/ภาษา/ภาษาอังกฤษ/admin/main.php _MD_PM_READ, _MD_PM_SUBJECT_ICONS
+ - โมดูล\ระบบ/ภาษา/อังกฤษ/admin/tplsets.php _AM_SYSTEM_TEMPLATES_SET
+ - ลบโมดูล/ระบบ/ธีม/ค่าเริ่มต้น/ภาษา/ภาษาอังกฤษ/admin/admin.php _OXYGEN_XOOPSENGINE
+ - ลบโมดูล/ระบบ/ภาษา/ภาษาอังกฤษ/admin/blocksadmin.php _AM_SYSTEM_BLOCKS_SAVE
+ - เพิ่มภาษา/english/calendar.php _CAL_DEF_DATE_FORMAT
+ - เพิ่มภาษา/english/calendar.php _CAL_TT_DATE_FORMAT
+
+===============================
+2554/03/58: เวอร์ชัน 2.5.1 RC
+===============================
+
+เพิ่มค่าคงที่ภาษา:
+  โมดูล/ระบบ/ภาษา/ภาษาอังกฤษ/admin/images.php _AM_SYSTEM_IMAGES_URL
+  โมดูล/ระบบ/ธีม/ค่าเริ่มต้น/ภาษา/ภาษาอังกฤษ/admin/admin.php _OXYGEN_XOOPSENGINE
+
+ค่าคงที่ภาษาที่แก้ไข:
+  โมดูล/ระบบ/ธีม/ค่าเริ่มต้น/ภาษา/ภาษาอังกฤษ/admin/admin.php _OXYGEN_ABOUT_TEXT, _OXYGEN_WEBSITE
+  โมดูล/ระบบ/ภาษา/ภาษาอังกฤษ/helper/help_center.html, modulesadmin.html
+
+ลบค่าคงที่ภาษา:
+  โมดูล/ระบบ/ธีม/ค่าเริ่มต้น/ภาษา/ภาษาอังกฤษ/admin/admin.php _OXYGEN_XGIFTSHOP, _OXYGEN_XDONATIONS, _OXYGEN_XDONATIONS_TEXT, _OXYGEN_KEY, _OXYGEN_LICENSE, _OXYGEN_SOURCEFORGE_TEXT, _OXYGEN_POWERED_BY
+ไดเร็กทอรี
+  โมดูล/ระบบ/ธีม/ค่าเริ่มต้น/ภาษา/ภาษาอังกฤษ/admin/admin.php _OXYGEN_XGIFTSHOP, _OXYGEN_XDONATIONS, _OXYGEN_XDONATIONS_TEXT, _OXYGEN_KEY, _OXYGEN_LICENSE, _OXYGEN_SOURCEFORGE_TEXT, _OXYGEN_POWERED_BY
+ไดเร็กทอรี
