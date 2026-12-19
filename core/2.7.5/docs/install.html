@@ -1,0 +1,135 @@
+html สาธารณะ "-//W3C//DTD HTML 4.01 เฉพาะกาล//EN"
+<html>
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<title>คำแนะนำในการติดตั้ง XOOPS</title>
+<meta content="XOOPS" name="keywords"/>
+<meta content="XOOPS installation guide" name="description"/>
+<style type="text/css">
+        body {
+            font-family:                        Lucida Grande, Verdana, Geneva, Sans-serif;
+            margin:                             0;
+            padding:                            0;
+            font-size:                          13px;
+            color:                              #333;
+            background-color:                   #fff;
+        }
+
+        a {
+            color:                              #3D9DD3;
+            background-color:                   transparent;
+            text-decoration:                    none;
+            font-weight:                        normal;
+        }
+
+        a:visited {
+            color:                              #3D9DD3;
+            background-color:                   transparent;
+            text-decoration:                    none;
+        }
+
+        a:hover {
+            color:                              #3D9DD3;
+            text-decoration:                    none;
+            background-color:                   transparent;
+        }
+
+        .page {
+            background-color:                   #fff;
+            margin:                             10px 30px 0;
+            padding:                            0;
+        }
+
+        .page h1 {
+            background-color:                   transparent;
+            border-bottom:                      1px solid #999;
+            color:                              #000;
+            font-size:                          18px;
+            font-weight:                        bold;
+            margin:                             28px 0 16px 0;
+            padding:                            5px 0 6px 0;
+        }
+
+        .page h2 {
+            background-color:                   transparent;
+            color:                              #000;
+            font-size:                          16px;
+            font-weight:                        bold;
+            margin:                             28px 0 16px 0;
+            padding:                            5px 0 6px 0;
+        }
+
+        .page h3 {
+            background-color:                   transparent;
+            color:                              #000;
+            font-size:                          14px;
+            font-weight:                        bold;
+        }
+
+        .page ul {
+            margin:                             20px 0 15px 0;
+        }
+
+        .page li {
+            margin-bottom:                      9px;
+        }
+
+        .page li p {
+            margin-left:                        0;
+            margin-right:                       0;
+        }
+
+        p {    }
+
+    </style>
+</head>
+<body>
+<div class="page">
+<h1>กำลังติดตั้ง XOOPS</h1>
+<h2>ติดตั้งครั้งแรก</h2>
+<h3>คำนำ:</h3>
+<p>
+<abbr title="eXtensible Object-Oriented Portal System">หุหุ</abbr> เป็นโอเพ่นซอร์ส
+        ระบบเผยแพร่เว็บเชิงวัตถุที่เขียนด้วย PHP เป็นเครื่องมือที่เหมาะสำหรับ
+        การพัฒนาเว็บไซต์ชุมชนไดนามิกขนาดเล็กถึงขนาดใหญ่ พอร์ทัลภายในบริษัท พอร์ทัลองค์กร เว็บล็อก และอื่นๆ อีกมากมาย
+    </p>
+<p>
+        XOOPS ได้รับการเผยแพร่ภายใต้เงื่อนไขของ
+        <a href="https://www.gnu.org/licenses/gpl-2.0.html" rel="external">GNU ใบอนุญาตสาธารณะทั่วไป (GPL)</a>
+        เวอร์ชัน 2 ขึ้นไป และใช้งานและแก้ไขได้ฟรี
+        สามารถแจกจ่ายซ้ำได้ฟรีตราบใดที่คุณปฏิบัติตามเงื่อนไขการแจกจ่ายของ GPL
+    </p>
+<h2>ข้อกำหนด</h2>
+<ul>
+<li>เซิร์ฟเวอร์ WWW (<a href="http://www.apache.org/" rel="external">อาปาเช่</a>, <a href="https://www.nginx.com/" rel="external" s="">NGINX</a>, IIS ฯลฯ)</li>
+<li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 หรือสูงกว่า แนะนำ 8.4+</li>
+<li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7 .8 หรือสูงกว่า แนะนำให้ใช้ MySQL 8.4.5+</li>
+</ul>
+<h3>ก่อนที่จะติดตั้ง</h3>
+<ol>
+<li>ตั้งค่าเซิร์ฟเวอร์ WWW, PHP และเซิร์ฟเวอร์ฐานข้อมูลอย่างถูกต้อง</li>
+<li>เตรียมฐานข้อมูลสำหรับไซต์ XOOPS ของคุณ</li>
+<li>เตรียมบัญชีผู้ใช้และให้สิทธิ์ผู้ใช้ในการเข้าถึงฐานข้อมูล</li>
+<li>ทำให้ไดเร็กทอรีและไฟล์สามารถเขียนได้: %s</li>
+<li>เพื่อความปลอดภัย ขอแนะนำอย่างยิ่งให้ย้ายไดเร็กทอรีทั้งสองที่อยู่ด้านล่างออกไป <a href="http://phpsec.org/projects/guide/3.html" rel="external">รูทเอกสาร</a> และเปลี่ยนชื่อโฟลเดอร์: %s</li>
+<li>สร้าง (หากยังไม่มี) และทำให้ไดเร็กทอรีสามารถเขียนได้: %s</li>
+<li>เปิดคุกกี้และ JavaScript ของเบราว์เซอร์ของคุณ</li>
+</ol>
+<h2>กำลังติดตั้งในเครื่อง</h2>
+<p>หากคุณใช้งานสภาพแวดล้อมท้องถิ่นสำหรับการพัฒนาหรือการทดสอบ ตรวจสอบให้แน่ใจว่าคุณมีสภาพแวดล้อมก่อนหน้านี้
+    ตรงตามข้อกำหนด เมื่อเสร็จแล้วให้คัดลอกเนื้อหาของไฟล์ <em>htdocs</em> (จาก XOOPS
+    การแจกจ่ายไฟล์) ไปยังเส้นทางเอกสารรูทของสภาพแวดล้อมเว็บของคุณ เมื่อคัดลอกไฟล์ไปที่นั่นแล้ว
+    คุณสามารถเริ่มการติดตั้งได้โดยชี้เบราว์เซอร์ไปที่ "http://<em>yoursite.com</em>". นี่จะเป็นการเริ่มกระบวนการติดตั้ง
+</p>
+<h2>กำลังติดตั้งบนแพลตฟอร์มที่โฮสต์</h2>
+<p>หากคุณใช้งานในสภาพแวดล้อมที่โฮสต์ ให้แตกไฟล์ XOOPS ภายในเครื่องหรือบนเซิร์ฟเวอร์ หากคุณมี
+    การเข้าถึงเชลล์ (เช่น SSH) เมื่อเสร็จแล้ว ตรวจสอบให้แน่ใจว่าได้ย้ายหรือคัดลอกไฟล์ XOOPS ทั้งหมดจากไฟล์ <em>htdocs</em>
+    ไปยังไดเร็กทอรีเว็บหลักของคุณ (โดยปกติแล้วผู้ให้บริการของคุณจะแจ้งเส้นทางไปยังตำแหน่งนี้)
+    เมื่อคัดลอกไฟล์ไปที่นั่นแล้ว คุณสามารถเริ่มการติดตั้งได้โดยชี้เบราว์เซอร์ไปที่
+    "http://<em>yoursite.com</em>". นี่จะเป็นการเริ่มกระบวนการติดตั้ง
+</p>
+<h2>กำลังดำเนินการติดตั้งต่อไป</h2>
+<p>เพียงทำตามคำแนะนำทีละขั้นตอนในตัวติดตั้ง</p>
+</div>
+</body>
+</html>
