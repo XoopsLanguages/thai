@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'ตรวจสอบตาราง')
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'วิเคราะห์ตาราง');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'ระเบียน');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'ปรับปรุงตาราง');
+
+// ---- scaffolded for [thai] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'ไม่สามารถสร้างหรือป้องกันไดเรกทอรีดัมพ์ได้ จึงไม่ได้เขียนไฟล์ดัมพ์');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'เขียนไฟล์ดัมพ์แล้ว แต่ไม่สามารถจำกัดสิทธิ์ให้เหลือเฉพาะเจ้าของ (0600) ได้ โปรดตรวจสอบไฟล์ก่อนปล่อยไว้บนเซิร์ฟเวอร์');

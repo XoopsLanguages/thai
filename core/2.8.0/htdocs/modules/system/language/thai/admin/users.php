@@ -148,3 +148,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', 'พบผู้ใช้ %s คน');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'ไม่พบผู้ใช้ดังกล่าว');
+
+// ---- scaffolded for [thai] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'ที่อยู่อีเมลไม่ถูกต้อง');

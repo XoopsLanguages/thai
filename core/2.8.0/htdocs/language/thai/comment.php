@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'ปิดใช้งานความเห็น');
 define('_CM_USER', 'ชื่อ');
 define('_CM_EMAIL', 'อีเมล');
 define('_CM_URL', 'เว็บไซต์');
+
+// ---- scaffolded for [thai] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'ไม่สามารถบันทึกความคิดเห็นได้');

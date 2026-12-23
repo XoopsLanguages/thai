@@ -11,7 +11,7 @@ define('_AM_TH_ตัวแทน', 'AGENT');
 define('_AM_TH_TYPE', 'ประเภท');
 define('_AM_TH_DESCRIPTION', 'คำอธิบาย');
 define('_AM_TH_BADIPS','IP ไม่ถูกต้อง<br><br><span style="font-weight:normal;">เขียนแต่ละบรรทัด IP<br>blank หมายความว่าอนุญาตให้ใช้ IP ทั้งหมด</span>');
-define('_AM_TH_GROUP1IPS','IP ที่อนุญาตสำหรับกลุ่ม=1<br><br><span style="font-weight:normal;">เขียนแต่ละ IP บรรทัด<br>192.168. หมายถึง 192.168.*<br>blank หมายถึง IP ทั้งหมดได้รับอนุญาต</span>');
+define('_AM_TH_GROUP1IPS','IP ที่อนุญาตสำหรับ Group=1<br><br><span style="font-weight:normal;">ป้อนหนึ่งที่อยู่หรือหนึ่งคำนำหน้าต่อบรรทัด คำนำหน้าลงท้ายด้วยจุดหรือเครื่องหมายทวิภาค (192.168. หรือ 2001:db8:)<br>ใส่ IP ปัจจุบันของคุณ หรือเว้นว่างไว้เพื่ออนุญาตทุก IP</span>');
 define('_AM_LABEL_COMPACTLOG', 'บันทึกแบบย่อ');
 define('_AM_BUTTON_COMPACTLOG', 'บีบอัด!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'บันทึกที่ซ้ำกัน (IP,ประเภท) จะถูกลบออก');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'ชั่วโมงที่แล้ว')
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [thai] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'ไม่ได้บันทึกทั้งสองรายการ โปรดป้อนที่อยู่หรือคำนำหน้าของกลุ่ม 1 ที่ถูกต้องซึ่งรวม IP ปัจจุบันของคุณ หรือเว้นว่างไว้เพื่ออนุญาตทุก IP');

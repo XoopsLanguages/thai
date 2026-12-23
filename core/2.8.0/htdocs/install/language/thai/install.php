@@ -205,3 +205,14 @@ define('_WEBSITE_FOOTER', "ขับเคลื่อนโดย XOOPS © 2001
 define('_WEBSITE_COPYRIGHT', 'ลิขสิทธิ์ © 2001-{X_YEAR}');
 define('_WEBSITE_DESCRIPTION', 'XOOPS เป็นสคริปต์พอร์ทัลโอเพ่นซอร์สที่ใช้ Object Oriented แบบไดนามิกที่เขียนด้วย PHP');
 define('_WEBSITE_CENSOR_REPLACE', 'อุ๊ย');
+
+// ---- scaffolded for [thai] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'แสดงรหัสผ่าน');
+define('ADMIN_HIDE_PASSWORDS', 'ซ่อนรหัสผ่าน');
+define('MISSING_REQUIRED_EXTENSIONS', 'ไม่พบส่วนขยาย PHP ที่จำเป็น');
+define('MISSING_REQUIRED_EXTENSIONS_MSG', 'ไม่สามารถติดตั้ง XOOPS ได้ เนื่องจากส่วนขยาย PHP ที่จำเป็นต่อไปนี้ไม่พร้อมใช้งาน: %s โปรดเปิดใช้งานในการตั้งค่า PHP (php.ini) แล้วรีสตาร์ตเว็บเซิร์ฟเวอร์ จากนั้นโหลดหน้านี้ใหม่');
+define('ERR_PASSWORD_CHARACTER', 'รหัสผ่านมีอักขระที่ไม่สามารถใช้ได้');
+define('TOGGLE_NAVIGATION', 'สลับการนำทาง');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'ยังไม่ได้ติดตั้งไลบรารี XOOPS ในโฟลเดอร์นี้: ไม่พบ vendor/autoload.php หรือไลบรารี XMF โปรดใช้แพ็กเกจรุ่นเผยแพร่ซึ่งมีไลบรารีเหล่านี้รวมอยู่ หรือเรียกใช้ "composer install" ในโฟลเดอร์รากของซอร์สโค้ด');

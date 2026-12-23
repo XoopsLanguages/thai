@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [thai] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'แสดงรหัสผ่าน');
+define('_HIDE_PASSWORD', 'ซ่อนรหัสผ่าน');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'ไม่ได้บันทึกบัญชี: ไม่สามารถอ่านระดับปัจจุบันของบัญชีได้ โปรดลองอีกครั้ง');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'ไม่ได้เปิดใช้งานบัญชี: ไม่สามารถลืมอุปกรณ์ที่จดจำไว้ได้ โปรดลองอีกครั้ง');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'ไม่ได้บันทึกบัญชี: มีผู้อื่นเปลี่ยนระดับของบัญชีในระหว่างนั้น โปรดโหลดบัญชีใหม่แล้วลองอีกครั้ง');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'ไม่สามารถบันทึกบัญชีได้');

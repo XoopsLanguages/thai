@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'ข้อความส่วน�
 define('_MI_SYSTEM_MENUS_ACTIVE', 'เปิดใช้งานระบบเมนู');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'เปิดใช้งานระบบการจัดการเมนูในตัวสำหรับการนำทางไซต์');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'เปิดใช้งานการจัดการภาษา');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'จัดการรีจิสทรีของโลแคล แพ็กภาษา การตรวจสอบสถานะ และการแทนที่คำแปลของเว็บไซต์');
 define('_MI_SYSTEM_BNAME14', 'ตัวสลับภาษา');

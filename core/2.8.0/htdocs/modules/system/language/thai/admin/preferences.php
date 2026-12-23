@@ -174,8 +174,8 @@ define('_MD_AM_DTPLSETDSC', '');
 define('_MD_AM_SSLLINK', 'URL ของหน้าเข้าสู่ระบบ SSL');
 define('_MD_AM_SSLLINKDSC', '');
 define('_MD_AM_MAILER', 'การตั้งค่าอีเมล');
-define('_MD_AM_MAILER_MAIL', '');
-define('_MD_AM_MAILER_SENDMAIL', '');
+define('_MD_AM_MAILER_MAIL', 'PHP mail()');
+define('_MD_AM_MAILER_SENDMAIL', 'sendmail');
 define('_MD_AM_MAILER_', '');
 define('_MD_AM_MAILFROM', 'ที่อยู่ FROM');
 define('_MD_AM_MAILFROMDESC', '');
@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'การยืนยันตัวตนแบ
 define('_MD_AM_TWOFACTORMODEDSC', 'ปิด จะหยุดการตรวจสอบขั้นตอนที่สองทั้งหมดชั่วคราว ในขณะที่ยังคงการลงทะเบียนของสมาชิกแต่ละคนไว้ ไม่บังคับ จะให้สมาชิกลงทะเบียนแอปยืนยันตัวตนหรือรหัสทางอีเมล และตรวจสอบสมาชิกที่ลงทะเบียนไว้แล้ว');
 define('_MD_AM_TWOFACTORMODE_OFF', 'ปิด (หยุดชั่วคราว)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'ไม่บังคับ');
+
+// ---- scaffolded for [thai] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'ตัวแก้ไข');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'ปุ่มแถบเครื่องมือ SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'ปุ่มที่แสดงในแถบเครื่องมือ SCEditor ปุ่มจะคงลำดับและการจัดกลุ่มมาตรฐานไว้ ยกเลิกการเลือกปุ่มเพื่อซ่อน ปุ่ม mp3 จะปรากฏเฉพาะเมื่อเปิดใช้ส่วนขยาย mp3 ใน config.php ของ textsanitizer (xoops_data/configs/textsanitizer/)');
+define('_MD_AM_SCEDITOR_PLUGINS', 'ปลั๊กอิน SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'ปลั๊กอิน SCEditor ที่เป็นทางเลือกซึ่งจะโหลด: autosave (กู้คืนข้อความที่ยังไม่ได้ส่ง), autoyoutube (เปลี่ยนลิงก์ YouTube ที่วางให้เป็นวิดีโอ), plaintext (วางเป็นข้อความธรรมดา), undo (ประวัติการเลิกทำ/ทำซ้ำ)');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'เปิดใช้งานอีโมติคอนใน SCEditor หรือไม่?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'แสดงปุ่มอีโมติคอนและเปลี่ยนรหัสสไมลีเป็นรูปภาพขณะพิมพ์ สไมลีมาจาก ระบบ > สไมลี');
+define('_MD_AM_SCEDITOR_RESIZE', 'อนุญาตให้ปรับขนาด SCEditor หรือไม่?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'ให้ผู้ใช้ลากขอบด้านล่างเพื่อปรับขนาดตัวแก้ไขได้');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'ขยาย SCEditor ตามเนื้อหาหรือไม่?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'ทำให้ตัวแก้ไขสูงขึ้นโดยอัตโนมัติเมื่อข้อความยาวขึ้น');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'เปิดใช้งานการตรวจตัวสะกดใน SCEditor หรือไม่?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'ใช้ตัวตรวจตัวสะกดของเบราว์เซอร์ขณะพิมพ์');
+define('_MD_AM_SCEDITOR_WIDTH', 'ความกว้าง SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'ความกว้างเริ่มต้น เช่น 100% หรือ 600px โมดูลที่กำหนดความกว้างของตนเองจะใช้ค่าของตนต่อไป');
+define('_MD_AM_SCEDITOR_HEIGHT', 'ความสูง SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'ความสูงเริ่มต้น เช่น 400px โมดูลที่กำหนดความสูงของตนเองจะใช้ค่าของตนต่อไป');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'หมวดหมู่รูปภาพสำหรับการวางรูปใน SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID ของหมวดหมู่รูปภาพที่รับรูปภาพซึ่งลากมาวางหรือวางลงในตัวแก้ไข (ดู ระบบ > รูปภาพ) ค่า 0 คือปิดฟีเจอร์นี้ เฉพาะผู้ใช้ที่เข้าสู่ระบบและมีสิทธิ์อัปโหลดไปยังหมวดหมู่นั้นเท่านั้นที่วางรูปภาพได้');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— ค่าเริ่มต้นของไซต์ —');

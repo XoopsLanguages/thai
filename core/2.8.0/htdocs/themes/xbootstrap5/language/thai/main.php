@@ -68,3 +68,35 @@ define('THEME_ACCOUNT_TOOLBAR', 'แถบเครื่องมือ');
 //2.7.1
 //Comment view options (used by modules/system/system_comments_controls.tpl)
 define('THEME_COMMENT_OPTIONS', 'ตัวเลือกการแสดงความคิดเห็น');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'แก้ไขบล็อก');
+define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'แก้ไขบล็อกนี้');
+define('THEME_TOOLBAR_SETTINGS', 'การตั้งค่า');
+define('THEME_TOOLBAR_CONTROL_PANEL', 'แผงควบคุม');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'การกำหนดค่าระบบ');
+define('THEME_TOOLBAR_PREFERENCES', 'การตั้งค่า');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'โมดูลระบบ');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'การตั้งค่าทั่วไป');
+define('THEME_TOOLBAR_MENUS', 'เมนู');
+define('THEME_TOOLBAR_LANGUAGES', 'ภาษา');
+define('THEME_TOOLBAR_TOOLS', 'เครื่องมือ');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'ตัวเลือกระบบ');
+define('THEME_TOOLBAR_MODULES', 'โมดูล');
+define('THEME_TOOLBAR_BLOCKS', 'บล็อก');
+define('THEME_TOOLBAR_TEMPLATES', 'แม่แบบ');
+define('THEME_TOOLBAR_MAINTENANCE', 'การบำรุงรักษา');
+define('THEME_TOOLBAR_DEBUGMODE', 'โหมดดีบัก');
+define('THEME_TOOLBAR_THIS_MODULE', 'โมดูลนี้');
+define('THEME_TOOLBAR_USER_TOOLS', 'ผู้ใช้');
+define('THEME_TOOLBAR_USERS', 'ผู้ใช้');
+define('THEME_TOOLBAR_GROUPS', 'กลุ่ม');
+define('THEME_TOOLBAR_RANKS', 'อันดับ');
+define('THEME_TOOLBAR_FIND', 'ค้นหา');
+define('THEME_TOOLBAR_MAIL', 'อีเมล');
+define('THEME_TOOLBAR_COMMENTS', 'ความคิดเห็น');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'รูปภาพ');
+define('THEME_TOOLBAR_IMAGES', 'รูปภาพ');
+define('THEME_TOOLBAR_AVATARS', 'อวตาร');
+define('THEME_TOOLBAR_SMILIES', 'อีโมติคอน');
+define('THEME_TOOLBAR_BANNERS', 'แบนเนอร์');

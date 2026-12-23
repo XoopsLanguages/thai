@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'การใช้งาน');
 define('_AM_SYSTEM_ACTIVE', 'ใช้งาน');
 define('_AM_SYSTEM_MENUS', 'เมนู');
 define('_AM_SYSTEM_MENUS_DESC', 'จัดการเมนูนำทางไซต์');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'ภาษา');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'จัดการโลแคลส่วนติดต่อผู้ใช้ที่ติดตั้ง สถานะชุดภาษา และการแทนที่คำแปลของไซต์');

@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'ความกว้าง:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'ความสูง:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'ลิงก์วิกิ');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'หน้าวิกิ:');
+
+// ---- scaffolded for [thai] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'เสียง MP3');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'URL ของ MP3 (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'ไม่สามารถอัปโหลดรูปภาพได้:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'รูปภาพมีขนาดใหญ่กว่าที่หมวดหมู่รูปภาพนี้อนุญาต');

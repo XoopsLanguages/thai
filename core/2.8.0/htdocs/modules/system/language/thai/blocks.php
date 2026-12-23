@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Block 'Waiting Contents' เล
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'ความสูงของบล็อก (บรรทัด)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'ภาษา');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'การแสดงภาษา');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'ตารางธง');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'ธงและชื่อในภาษาของตนเอง');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'เฉพาะชื่อในภาษาของตนเอง');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'รายการแบบเลื่อนลง');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'คอลัมน์ (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'ความกว้างของธงเป็นพิกเซล (16–48)');

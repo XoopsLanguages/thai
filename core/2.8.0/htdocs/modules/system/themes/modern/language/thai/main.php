@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'ลิงก์');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'รายการ');
+
+// ---- scaffolded for [thai] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'ไม่มีประกาศความปลอดภัยที่เผยแพร่แล้วครอบคลุมเวอร์ชันที่ติดตั้ง (ตรวจสอบด้วย Packagist)');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'ไม่สามารถตรวจสอบประกาศความปลอดภัยได้');

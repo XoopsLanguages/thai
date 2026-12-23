@@ -37,3 +37,6 @@ define('_CONTINUE', 'ดำเนินการต่อ');
 define('XOOPS_ERROR_ENCOUNTERED', 'ข้อผิดพลาด');
 define('XOOPS_ERROR_SEE_BELOW', 'ดูข้อความด้านล่าง');
 define('_FILE_ACCESS_ERROR', 'ไม่สามารถเข้าถึงไฟล์ %s');
+
+// ---- scaffolded for [thai] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'สลับการนำทาง');

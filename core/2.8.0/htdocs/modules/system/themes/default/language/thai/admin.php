@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'หากคุณต้องการควา�
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'แพ็คเกจ Composer');
 
+
+// ---- scaffolded for [thai] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'ตัวแก้ไข');
+define('_OXYGEN_DARK_MODE', 'โหมดมืด');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'ไม่มีประกาศความปลอดภัยที่เผยแพร่แล้วครอบคลุมเวอร์ชันที่ติดตั้ง (ตรวจสอบด้วย Packagist)');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'ไม่สามารถตรวจสอบประกาศความปลอดภัยได้');

@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>ขออภัย ไม่รองรับไ�
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'ออกจากระบบแผงโฆษณาแล้ว');
+
+// ---- scaffolded for [thai] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'ออกจากระบบพื้นที่ลูกค้าแบนเนอร์หรือไม่?');
+define('_BANNERS_LOGGED_OUT', 'คุณออกจากระบบพื้นที่ลูกค้าแบนเนอร์แล้ว');
+define('_BANNERS_SEND_STATS_CONFIRM', 'ส่งสถิติของแบนเนอร์ %d ไปยังอีเมลของบัญชีของคุณหรือไม่?');

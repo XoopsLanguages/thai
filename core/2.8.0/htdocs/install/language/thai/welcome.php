@@ -19,7 +19,7 @@ $content = '
 <h3>ความต้องการ</h3>
 <ul>
     <li>WWW เซิร์ฟเวอร์ (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS ฯลฯ)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 หรือสูงกว่า 8.4+ แนะนำ</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 หรือสูงกว่า 8.5+ แนะนำ</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 หรือสูงกว่า 8.4.5+ แนะนำ </li>
 </ul>
 <h3>ก่อนติดตั้ง</h3>
