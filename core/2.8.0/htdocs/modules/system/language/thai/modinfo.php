@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'เปิดใช้งานระบ�
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'เปิดใช้งานการจัดการภาษา');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'จัดการรีจิสทรีของโลแคล แพ็กภาษา การตรวจสอบสถานะ และการแทนที่คำแปลของเว็บไซต์');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'เริ่มด้วยภาษาของเบราว์เซอร์');
 define('_MI_SYSTEM_BNAME14', 'ตัวสลับภาษา');

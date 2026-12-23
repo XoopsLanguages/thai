@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'ธง (ไม่บังคับ)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'ธงอัตโนมัติ (ตามภาษา)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'ระบบจะกำหนดธงให้โดยอัตโนมัติ เลือกไฟล์ PNG ในเครื่องจาก images/flags เพื่อใช้แทน หรือลบชื่อไฟล์เพื่อกลับไปใช้ตัวเลือกอัตโนมัติ');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'ระบบจะกำหนดธงให้โดยอัตโนมัติ เลือกธงอื่นจาก images/flags หรือเลือกธงอัตโนมัติเพื่อกลับไปใช้');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'ผลการดาวน์โหลด');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'ดาวน์โหลดและติดตั้งแล้ว');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ส่งไฟล์ ZIP ไปยังเบราว์เซอร์แล้ว (ไม่ได้ติดตั้ง)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'อัปเดตไฟล์ซ�
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'ตัวอย่างโค้ด');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'กรองตามชื่อหรือรหัสภาษา');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'ที่เลือก (รวมแถวที่ซ่อนอยู่):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'แสดงภาษาของเบราว์เซอร์แก่ผู้เยี่ยมชมใหม่ หากเปิดใช้งานภาษานั้นที่นี่');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'มิฉะนั้นผู้เยี่ยมชมใหม่จะเห็นภาษาเริ่มต้น บล็อกภาษาและภาษาในโปรไฟล์ผู้ใช้จะมีผลก่อนเสมอ');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'ล้างแคชคำแปล');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'รีเฟรชคำแปลหลังแก้ไขด้วยตนเอง และล้างแคชผลลัพธ์ที่ Smarty แสดงผลทั้งหมดด้วย');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'ล้างแคชคำแปลและแคชผลลัพธ์ของ Smarty แล้ว');
